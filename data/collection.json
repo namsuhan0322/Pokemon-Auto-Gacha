@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 358,
-  "updatedAt": "2026-11-28T10:33:17.477Z",
+  "totalPulls": 359,
+  "updatedAt": "2026-11-28T18:25:17.398Z",
   "lastPull": {
-    "id": 962,
-    "name": "bombirdier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+    "id": 1001,
+    "name": "wo-chien",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
     "types": [
-      "flying",
-      "dark"
+      "dark",
+      "grass"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-11-28T10:33:17.477Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-11-28T18:25:17.398Z"
   },
   "pulls": [
+    {
+      "id": 1001,
+      "name": "wo-chien",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+      "types": [
+        "dark",
+        "grass"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-11-28T18:25:17.398Z"
+    },
     {
       "id": 962,
       "name": "bombirdier",
@@ -116,18 +128,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-11-25T17:39:00.715Z"
-    },
-    {
-      "id": 225,
-      "name": "delibird",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
-      "types": [
-        "ice",
-        "flying"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-11-25T06:43:55.686Z"
     }
   ],
   "pokemon": {
@@ -4714,6 +4714,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T00:21:34.001Z",
       "lastPulledAt": "2026-10-02T14:57:55.319Z"
+    },
+    "1001": {
+      "id": 1001,
+      "name": "wo-chien",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+      "types": [
+        "dark",
+        "grass"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-11-28T18:25:17.398Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-28T18:25:17.398Z",
+      "lastPulledAt": "2026-11-28T18:25:17.398Z"
     },
     "1007": {
       "id": 1007,
