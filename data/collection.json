@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 359,
-  "updatedAt": "2026-11-28T18:25:17.398Z",
+  "totalPulls": 360,
+  "updatedAt": "2026-11-28T23:51:25.170Z",
   "lastPull": {
-    "id": 1001,
-    "name": "wo-chien",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+    "id": 850,
+    "name": "sizzlipede",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png",
     "types": [
-      "dark",
-      "grass"
+      "fire",
+      "bug"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-11-28T18:25:17.398Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-11-28T23:51:25.170Z"
   },
   "pulls": [
+    {
+      "id": 850,
+      "name": "sizzlipede",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png",
+      "types": [
+        "fire",
+        "bug"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-11-28T23:51:25.170Z"
+    },
     {
       "id": 1001,
       "name": "wo-chien",
@@ -116,18 +128,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-11-26T01:09:42.876Z"
-    },
-    {
-      "id": 710,
-      "name": "pumpkaboo-average",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/710.png",
-      "types": [
-        "ghost",
-        "grass"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-11-25T17:39:00.715Z"
     }
   ],
   "pokemon": {
@@ -4007,6 +4007,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T10:30:54.258Z",
       "lastPulledAt": "2026-11-08T23:33:06.844Z"
+    },
+    "850": {
+      "id": 850,
+      "name": "sizzlipede",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png",
+      "types": [
+        "fire",
+        "bug"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-11-28T23:51:25.170Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-28T23:51:25.170Z",
+      "lastPulledAt": "2026-11-28T23:51:25.170Z"
     },
     "851": {
       "id": 851,
