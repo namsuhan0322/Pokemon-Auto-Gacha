@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 360,
-  "updatedAt": "2026-11-28T23:51:25.170Z",
+  "totalPulls": 361,
+  "updatedAt": "2026-11-29T05:18:43.165Z",
   "lastPull": {
-    "id": 850,
-    "name": "sizzlipede",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/850.png",
+    "id": 80,
+    "name": "slowbro",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
     "types": [
-      "fire",
-      "bug"
+      "water",
+      "psychic"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-11-28T23:51:25.170Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-11-29T05:18:43.165Z"
   },
   "pulls": [
+    {
+      "id": 80,
+      "name": "slowbro",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T05:18:43.165Z"
+    },
     {
       "id": 850,
       "name": "sizzlipede",
@@ -117,17 +129,6 @@
       "totalStats": 295,
       "grade": "N",
       "pulledAt": "2026-11-26T09:29:07.521Z"
-    },
-    {
-      "id": 136,
-      "name": "flareon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T01:09:42.876Z"
     }
   ],
   "pokemon": {
@@ -501,6 +502,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-22T00:52:58.628Z",
       "lastPulledAt": "2026-09-22T00:52:58.628Z"
+    },
+    "80": {
+      "id": 80,
+      "name": "slowbro",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/80.png",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-11-29T05:18:43.165Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T05:18:43.165Z",
+      "lastPulledAt": "2026-11-29T05:18:43.165Z"
     },
     "82": {
       "id": 82,
