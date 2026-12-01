@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 365,
-  "updatedAt": "2026-11-30T13:24:52.609Z",
+  "totalPulls": 366,
+  "updatedAt": "2026-12-01T04:02:31.831Z",
   "lastPull": {
-    "id": 142,
-    "name": "aerodactyl",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
+    "id": 406,
+    "name": "budew",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png",
     "types": [
-      "rock",
-      "flying"
+      "grass",
+      "poison"
     ],
-    "totalStats": 515,
-    "grade": "SR",
-    "pulledAt": "2026-11-30T13:24:52.609Z"
+    "totalStats": 280,
+    "grade": "N",
+    "pulledAt": "2026-12-01T04:02:31.831Z"
   },
   "pulls": [
+    {
+      "id": 406,
+      "name": "budew",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "totalStats": 280,
+      "grade": "N",
+      "pulledAt": "2026-12-01T04:02:31.831Z"
+    },
     {
       "id": 142,
       "name": "aerodactyl",
@@ -119,17 +131,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-28T02:14:25.908Z"
-    },
-    {
-      "id": 493,
-      "name": "arceus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/493.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 720,
-      "grade": "SSR",
-      "pulledAt": "2026-11-27T19:49:20.827Z"
     }
   ],
   "pokemon": {
@@ -2202,10 +2203,10 @@
       "totalStats": 280,
       "grade": "N",
       "pulledAt": "2026-09-17T10:13:24.446Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T10:13:24.446Z",
-      "lastPulledAt": "2026-11-06T17:42:00.892Z"
+      "lastPulledAt": "2026-12-01T04:02:31.831Z"
     },
     "411": {
       "id": 411,
