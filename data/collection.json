@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-12-02T17:48:53.613Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-12-03T19:05:26.334Z",
   "lastPull": {
-    "id": 669,
-    "name": "flabebe",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/669.png",
+    "id": 567,
+    "name": "archeops",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
     "types": [
-      "fairy"
+      "rock",
+      "flying"
     ],
-    "totalStats": 303,
-    "grade": "N",
-    "pulledAt": "2026-12-02T17:48:53.613Z"
+    "totalStats": 567,
+    "grade": "SR",
+    "pulledAt": "2026-12-03T19:05:26.334Z"
   },
   "pulls": [
+    {
+      "id": 567,
+      "name": "archeops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "totalStats": 567,
+      "grade": "SR",
+      "pulledAt": "2026-12-03T19:05:26.334Z"
+    },
     {
       "id": 669,
       "name": "flabebe",
@@ -118,18 +131,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-11-28T23:51:25.170Z"
-    },
-    {
-      "id": 1001,
-      "name": "wo-chien",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
-      "types": [
-        "dark",
-        "grass"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-11-28T18:25:17.398Z"
     }
   ],
   "pokemon": {
@@ -2964,6 +2965,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T08:52:12.526Z",
       "lastPulledAt": "2026-11-08T08:52:12.526Z"
+    },
+    "567": {
+      "id": 567,
+      "name": "archeops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "totalStats": 567,
+      "grade": "SR",
+      "pulledAt": "2026-12-03T19:05:26.334Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-03T19:05:26.334Z",
+      "lastPulledAt": "2026-12-03T19:05:26.334Z"
     },
     "575": {
       "id": 575,
