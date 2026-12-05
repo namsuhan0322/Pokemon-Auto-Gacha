@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 372,
-  "updatedAt": "2026-12-05T01:22:03.951Z",
+  "totalPulls": 373,
+  "updatedAt": "2026-12-05T09:28:55.475Z",
   "lastPull": {
-    "id": 438,
-    "name": "bonsly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png",
+    "id": 162,
+    "name": "furret",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
     "types": [
-      "rock"
+      "normal"
     ],
-    "totalStats": 290,
-    "grade": "N",
-    "pulledAt": "2026-12-05T01:22:03.951Z"
+    "totalStats": 415,
+    "grade": "R",
+    "pulledAt": "2026-12-05T09:28:55.475Z"
   },
   "pulls": [
+    {
+      "id": 162,
+      "name": "furret",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 415,
+      "grade": "R",
+      "pulledAt": "2026-12-05T09:28:55.475Z"
+    },
     {
       "id": 438,
       "name": "bonsly",
@@ -118,17 +129,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-11-30T03:06:00.469Z"
-    },
-    {
-      "id": 837,
-      "name": "rolycoly",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 240,
-      "grade": "N",
-      "pulledAt": "2026-11-29T21:53:01.242Z"
     }
   ],
   "pokemon": {
@@ -1069,10 +1069,10 @@
       "totalStats": 415,
       "grade": "R",
       "pulledAt": "2026-11-12T22:45:56.052Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-12T22:45:56.052Z",
-      "lastPulledAt": "2026-11-12T22:45:56.052Z"
+      "lastPulledAt": "2026-12-05T09:28:55.475Z"
     },
     "167": {
       "id": 167,
