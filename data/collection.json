@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-12-05T09:28:55.475Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-05T18:20:31.379Z",
   "lastPull": {
-    "id": 162,
-    "name": "furret",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
+    "id": 276,
+    "name": "taillow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
     "types": [
-      "normal"
+      "normal",
+      "flying"
     ],
-    "totalStats": 415,
-    "grade": "R",
-    "pulledAt": "2026-12-05T09:28:55.475Z"
+    "totalStats": 270,
+    "grade": "N",
+    "pulledAt": "2026-12-05T18:20:31.379Z"
   },
   "pulls": [
+    {
+      "id": 276,
+      "name": "taillow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-05T18:20:31.379Z"
+    },
     {
       "id": 162,
       "name": "furret",
@@ -117,18 +130,6 @@
       "totalStats": 515,
       "grade": "SR",
       "pulledAt": "2026-11-30T13:24:52.609Z"
-    },
-    {
-      "id": 381,
-      "name": "latios",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/381.png",
-      "types": [
-        "dragon",
-        "psychic"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-11-30T03:06:00.469Z"
     }
   ],
   "pokemon": {
@@ -1662,6 +1663,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T07:42:24.538Z",
       "lastPulledAt": "2026-10-21T10:04:21.707Z"
+    },
+    "276": {
+      "id": 276,
+      "name": "taillow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 270,
+      "grade": "N",
+      "pulledAt": "2026-12-05T18:20:31.379Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T18:20:31.379Z",
+      "lastPulledAt": "2026-12-05T18:20:31.379Z"
     },
     "280": {
       "id": 280,
