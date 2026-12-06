@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 377,
-  "updatedAt": "2026-12-06T16:51:57.976Z",
+  "totalPulls": 378,
+  "updatedAt": "2026-12-06T23:03:13.736Z",
   "lastPull": {
-    "id": 1008,
-    "name": "miraidon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
+    "id": 532,
+    "name": "timburr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
     "types": [
-      "electric",
-      "dragon"
+      "fighting"
     ],
-    "totalStats": 670,
-    "grade": "SSR",
-    "pulledAt": "2026-12-06T16:51:57.976Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-06T23:03:13.736Z"
   },
   "pulls": [
+    {
+      "id": 532,
+      "name": "timburr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-06T23:03:13.736Z"
+    },
     {
       "id": 1008,
       "name": "miraidon",
@@ -118,17 +128,6 @@
       "totalStats": 567,
       "grade": "SR",
       "pulledAt": "2026-12-03T19:05:26.334Z"
-    },
-    {
-      "id": 669,
-      "name": "flabebe",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/669.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 303,
-      "grade": "N",
-      "pulledAt": "2026-12-02T17:48:53.613Z"
     }
   ],
   "pokemon": {
@@ -2885,6 +2884,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T20:48:28.969Z",
       "lastPulledAt": "2026-11-01T19:09:51.237Z"
+    },
+    "532": {
+      "id": 532,
+      "name": "timburr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-06T23:03:13.736Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T23:03:13.736Z",
+      "lastPulledAt": "2026-12-06T23:03:13.736Z"
     },
     "537": {
       "id": 537,
