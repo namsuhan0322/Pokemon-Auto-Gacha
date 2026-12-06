@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 374,
-  "updatedAt": "2026-12-05T18:20:31.379Z",
+  "totalPulls": 375,
+  "updatedAt": "2026-12-06T00:24:21.965Z",
   "lastPull": {
-    "id": 276,
-    "name": "taillow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
+    "id": 254,
+    "name": "sceptile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
     "types": [
-      "normal",
-      "flying"
+      "grass"
     ],
-    "totalStats": 270,
-    "grade": "N",
-    "pulledAt": "2026-12-05T18:20:31.379Z"
+    "totalStats": 530,
+    "grade": "SR",
+    "pulledAt": "2026-12-06T00:24:21.965Z"
   },
   "pulls": [
+    {
+      "id": 254,
+      "name": "sceptile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T00:24:21.965Z"
+    },
     {
       "id": 276,
       "name": "taillow",
@@ -118,18 +128,6 @@
       "totalStats": 280,
       "grade": "N",
       "pulledAt": "2026-12-01T04:02:31.831Z"
-    },
-    {
-      "id": 142,
-      "name": "aerodactyl",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/142.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 515,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T13:24:52.609Z"
     }
   ],
   "pokemon": {
@@ -1521,6 +1519,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T15:36:29.844Z",
       "lastPulledAt": "2026-10-22T15:36:29.844Z"
+    },
+    "254": {
+      "id": 254,
+      "name": "sceptile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 530,
+      "grade": "SR",
+      "pulledAt": "2026-12-06T00:24:21.965Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T00:24:21.965Z",
+      "lastPulledAt": "2026-12-06T00:24:21.965Z"
     },
     "255": {
       "id": 255,
