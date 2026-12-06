@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 376,
-  "updatedAt": "2026-12-06T07:57:27.983Z",
+  "totalPulls": 377,
+  "updatedAt": "2026-12-06T16:51:57.976Z",
   "lastPull": {
-    "id": 76,
-    "name": "golem",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+    "id": 1008,
+    "name": "miraidon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
     "types": [
-      "rock",
-      "ground"
+      "electric",
+      "dragon"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-06T07:57:27.983Z"
+    "totalStats": 670,
+    "grade": "SSR",
+    "pulledAt": "2026-12-06T16:51:57.976Z"
   },
   "pulls": [
+    {
+      "id": 1008,
+      "name": "miraidon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
+      "types": [
+        "electric",
+        "dragon"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-06T16:51:57.976Z"
+    },
     {
       "id": 76,
       "name": "golem",
@@ -117,18 +129,6 @@
       "totalStats": 303,
       "grade": "N",
       "pulledAt": "2026-12-02T17:48:53.613Z"
-    },
-    {
-      "id": 363,
-      "name": "spheal",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/363.png",
-      "types": [
-        "ice",
-        "water"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-01T22:30:37.801Z"
     }
   ],
   "pokemon": {
@@ -4904,6 +4904,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T22:03:17.610Z",
       "lastPulledAt": "2026-09-27T22:03:17.610Z"
+    },
+    "1008": {
+      "id": 1008,
+      "name": "miraidon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
+      "types": [
+        "electric",
+        "dragon"
+      ],
+      "totalStats": 670,
+      "grade": "SSR",
+      "pulledAt": "2026-12-06T16:51:57.976Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T16:51:57.976Z",
+      "lastPulledAt": "2026-12-06T16:51:57.976Z"
     },
     "1009": {
       "id": 1009,
