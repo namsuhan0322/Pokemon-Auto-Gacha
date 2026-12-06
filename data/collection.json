@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-06T00:24:21.965Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-06T07:57:27.983Z",
   "lastPull": {
-    "id": 254,
-    "name": "sceptile",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
+    "id": 76,
+    "name": "golem",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
     "types": [
-      "grass"
+      "rock",
+      "ground"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-06T00:24:21.965Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-06T07:57:27.983Z"
   },
   "pulls": [
+    {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-06T07:57:27.983Z"
+    },
     {
       "id": 254,
       "name": "sceptile",
@@ -116,18 +129,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-01T22:30:37.801Z"
-    },
-    {
-      "id": 406,
-      "name": "budew",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/406.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 280,
-      "grade": "N",
-      "pulledAt": "2026-12-01T04:02:31.831Z"
     }
   ],
   "pokemon": {
@@ -485,6 +486,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T11:53:56.163Z",
       "lastPulledAt": "2026-10-15T20:22:05.730Z"
+    },
+    "76": {
+      "id": 76,
+      "name": "golem",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/76.png",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-06T07:57:27.983Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T07:57:27.983Z",
+      "lastPulledAt": "2026-12-06T07:57:27.983Z"
     },
     "79": {
       "id": 79,
