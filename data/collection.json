@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-06T23:03:13.736Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-07T04:11:44.516Z",
   "lastPull": {
-    "id": 532,
-    "name": "timburr",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
+    "id": 336,
+    "name": "seviper",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
     "types": [
-      "fighting"
+      "poison"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-06T23:03:13.736Z"
+    "totalStats": 458,
+    "grade": "R",
+    "pulledAt": "2026-12-07T04:11:44.516Z"
   },
   "pulls": [
+    {
+      "id": 336,
+      "name": "seviper",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-07T04:11:44.516Z"
+    },
     {
       "id": 532,
       "name": "timburr",
@@ -116,18 +127,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-04T09:55:03.008Z"
-    },
-    {
-      "id": 567,
-      "name": "archeops",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/567.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 567,
-      "grade": "SR",
-      "pulledAt": "2026-12-03T19:05:26.334Z"
     }
   ],
   "pokemon": {
@@ -1970,10 +1969,10 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-10-14T17:38:19.523Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T17:38:19.523Z",
-      "lastPulledAt": "2026-10-14T17:38:19.523Z"
+      "lastPulledAt": "2026-12-07T04:11:44.516Z"
     },
     "341": {
       "id": 341,
