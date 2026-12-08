@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-08T04:36:31.270Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-08T15:53:33.469Z",
   "lastPull": {
-    "id": 942,
-    "name": "maschiff",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+    "id": 928,
+    "name": "smoliv",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
     "types": [
-      "dark"
+      "grass",
+      "normal"
     ],
-    "totalStats": 340,
+    "totalStats": 260,
     "grade": "N",
-    "pulledAt": "2026-12-08T04:36:31.270Z"
+    "pulledAt": "2026-12-08T15:53:33.469Z"
   },
   "pulls": [
+    {
+      "id": 928,
+      "name": "smoliv",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+      "types": [
+        "grass",
+        "normal"
+      ],
+      "totalStats": 260,
+      "grade": "N",
+      "pulledAt": "2026-12-08T15:53:33.469Z"
+    },
     {
       "id": 942,
       "name": "maschiff",
@@ -116,17 +129,6 @@
       "totalStats": 415,
       "grade": "R",
       "pulledAt": "2026-12-05T09:28:55.475Z"
-    },
-    {
-      "id": 438,
-      "name": "bonsly",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/438.png",
-      "types": [
-        "rock"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-05T01:22:03.951Z"
     }
   ],
   "pokemon": {
@@ -4597,10 +4599,10 @@
       "totalStats": 260,
       "grade": "N",
       "pulledAt": "2026-10-31T22:31:22.539Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T22:31:22.539Z",
-      "lastPulledAt": "2026-10-31T22:31:22.539Z"
+      "lastPulledAt": "2026-12-08T15:53:33.469Z"
     },
     "929": {
       "id": 929,
