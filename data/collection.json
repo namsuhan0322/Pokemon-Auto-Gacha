@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-07T15:33:09.328Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-08T04:36:31.270Z",
   "lastPull": {
-    "id": 385,
-    "name": "jirachi",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/385.png",
+    "id": 942,
+    "name": "maschiff",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
     "types": [
-      "steel",
-      "psychic"
+      "dark"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-07T15:33:09.328Z"
+    "totalStats": 340,
+    "grade": "N",
+    "pulledAt": "2026-12-08T04:36:31.270Z"
   },
   "pulls": [
+    {
+      "id": 942,
+      "name": "maschiff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-08T04:36:31.270Z"
+    },
     {
       "id": 385,
       "name": "jirachi",
@@ -117,18 +127,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-05T01:22:03.951Z"
-    },
-    {
-      "id": 454,
-      "name": "toxicroak",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/454.png",
-      "types": [
-        "poison",
-        "fighting"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-04T18:39:17.418Z"
     }
   ],
   "pokemon": {
@@ -4677,10 +4675,10 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-11-01T22:47:05.902Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-01T22:47:05.902Z",
-      "lastPulledAt": "2026-11-01T22:47:05.902Z"
+      "lastPulledAt": "2026-12-08T04:36:31.270Z"
     },
     "951": {
       "id": 951,
