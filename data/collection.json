@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 383,
-  "updatedAt": "2026-12-09T01:37:14.230Z",
+  "totalPulls": 384,
+  "updatedAt": "2026-12-09T13:36:05.007Z",
   "lastPull": {
-    "id": 915,
-    "name": "lechonk",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+    "id": 985,
+    "name": "scream-tail",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png",
     "types": [
-      "normal"
+      "fairy",
+      "psychic"
     ],
-    "totalStats": 254,
-    "grade": "N",
-    "pulledAt": "2026-12-09T01:37:14.230Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-09T13:36:05.007Z"
   },
   "pulls": [
+    {
+      "id": 985,
+      "name": "scream-tail",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png",
+      "types": [
+        "fairy",
+        "psychic"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T13:36:05.007Z"
+    },
     {
       "id": 915,
       "name": "lechonk",
@@ -116,18 +129,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-06T00:24:21.965Z"
-    },
-    {
-      "id": 276,
-      "name": "taillow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/276.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 270,
-      "grade": "N",
-      "pulledAt": "2026-12-05T18:20:31.379Z"
     }
   ],
   "pokemon": {
@@ -4790,6 +4791,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T19:40:35.164Z",
       "lastPulledAt": "2026-09-18T19:40:35.164Z"
+    },
+    "985": {
+      "id": 985,
+      "name": "scream-tail",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png",
+      "types": [
+        "fairy",
+        "psychic"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T13:36:05.007Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-09T13:36:05.007Z",
+      "lastPulledAt": "2026-12-09T13:36:05.007Z"
     },
     "988": {
       "id": 988,
