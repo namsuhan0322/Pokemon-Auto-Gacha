@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 382,
-  "updatedAt": "2026-12-08T15:53:33.469Z",
+  "totalPulls": 383,
+  "updatedAt": "2026-12-09T01:37:14.230Z",
   "lastPull": {
-    "id": 928,
-    "name": "smoliv",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+    "id": 915,
+    "name": "lechonk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
     "types": [
-      "grass",
       "normal"
     ],
-    "totalStats": 260,
+    "totalStats": 254,
     "grade": "N",
-    "pulledAt": "2026-12-08T15:53:33.469Z"
+    "pulledAt": "2026-12-09T01:37:14.230Z"
   },
   "pulls": [
+    {
+      "id": 915,
+      "name": "lechonk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 254,
+      "grade": "N",
+      "pulledAt": "2026-12-09T01:37:14.230Z"
+    },
     {
       "id": 928,
       "name": "smoliv",
@@ -118,17 +128,6 @@
       "totalStats": 270,
       "grade": "N",
       "pulledAt": "2026-12-05T18:20:31.379Z"
-    },
-    {
-      "id": 162,
-      "name": "furret",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/162.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 415,
-      "grade": "R",
-      "pulledAt": "2026-12-05T09:28:55.475Z"
     }
   ],
   "pokemon": {
@@ -4536,10 +4535,10 @@
       "totalStats": 254,
       "grade": "N",
       "pulledAt": "2026-11-05T02:24:04.133Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T02:24:04.133Z",
-      "lastPulledAt": "2026-11-05T02:24:04.133Z"
+      "lastPulledAt": "2026-12-09T01:37:14.230Z"
     },
     "921": {
       "id": 921,
