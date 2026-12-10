@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-09T13:36:05.007Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-10T04:32:21.459Z",
   "lastPull": {
-    "id": 985,
-    "name": "scream-tail",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png",
+    "id": 514,
+    "name": "simisear",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png",
     "types": [
-      "fairy",
-      "psychic"
+      "fire"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-09T13:36:05.007Z"
+    "totalStats": 498,
+    "grade": "R",
+    "pulledAt": "2026-12-10T04:32:21.459Z"
   },
   "pulls": [
+    {
+      "id": 514,
+      "name": "simisear",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-10T04:32:21.459Z"
+    },
     {
       "id": 985,
       "name": "scream-tail",
@@ -118,17 +128,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-06T07:57:27.983Z"
-    },
-    {
-      "id": 254,
-      "name": "sceptile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/254.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-06T00:24:21.965Z"
     }
   ],
   "pokemon": {
@@ -2870,6 +2869,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T08:53:15.262Z",
       "lastPulledAt": "2026-10-08T08:53:15.262Z"
+    },
+    "514": {
+      "id": 514,
+      "name": "simisear",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/514.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-10T04:32:21.459Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-10T04:32:21.459Z",
+      "lastPulledAt": "2026-12-10T04:32:21.459Z"
     },
     "517": {
       "id": 517,
