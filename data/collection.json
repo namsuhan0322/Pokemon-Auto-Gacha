@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-10T20:07:56.943Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-11T10:10:01.884Z",
   "lastPull": {
-    "id": 248,
-    "name": "tyranitar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+    "id": 227,
+    "name": "skarmory",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
     "types": [
-      "rock",
-      "dark"
+      "steel",
+      "flying"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-10T20:07:56.943Z"
+    "totalStats": 465,
+    "grade": "R",
+    "pulledAt": "2026-12-11T10:10:01.884Z"
   },
   "pulls": [
+    {
+      "id": 227,
+      "name": "skarmory",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+      "types": [
+        "steel",
+        "flying"
+      ],
+      "totalStats": 465,
+      "grade": "R",
+      "pulledAt": "2026-12-11T10:10:01.884Z"
+    },
     {
       "id": 248,
       "name": "tyranitar",
@@ -117,18 +129,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-06T23:03:13.736Z"
-    },
-    {
-      "id": 1008,
-      "name": "miraidon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
-      "types": [
-        "electric",
-        "dragon"
-      ],
-      "totalStats": 670,
-      "grade": "SSR",
-      "pulledAt": "2026-12-06T16:51:57.976Z"
     }
   ],
   "pokemon": {
@@ -1410,10 +1410,10 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-09-29T04:05:03.518Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T04:05:03.518Z",
-      "lastPulledAt": "2026-09-29T04:05:03.518Z"
+      "lastPulledAt": "2026-12-11T10:10:01.884Z"
     },
     "229": {
       "id": 229,
