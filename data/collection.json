@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-11T10:10:01.884Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-12T03:20:45.108Z",
   "lastPull": {
-    "id": 227,
-    "name": "skarmory",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/227.png",
+    "id": 962,
+    "name": "bombirdier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
     "types": [
-      "steel",
-      "flying"
+      "flying",
+      "dark"
     ],
-    "totalStats": 465,
+    "totalStats": 485,
     "grade": "R",
-    "pulledAt": "2026-12-11T10:10:01.884Z"
+    "pulledAt": "2026-12-12T03:20:45.108Z"
   },
   "pulls": [
+    {
+      "id": 962,
+      "name": "bombirdier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+      "types": [
+        "flying",
+        "dark"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-12T03:20:45.108Z"
+    },
     {
       "id": 227,
       "name": "skarmory",
@@ -118,17 +130,6 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-07T04:11:44.516Z"
-    },
-    {
-      "id": 532,
-      "name": "timburr",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/532.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-06T23:03:13.736Z"
     }
   ],
   "pokemon": {
@@ -4755,10 +4756,10 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-10-04T02:20:32.142Z",
-      "count": 3,
-      "fusionLevel": 0,
+      "count": 4,
+      "fusionLevel": 1,
       "firstPulledAt": "2026-10-04T02:20:32.142Z",
-      "lastPulledAt": "2026-11-28T10:33:17.477Z"
+      "lastPulledAt": "2026-12-12T03:20:45.108Z"
     },
     "965": {
       "id": 965,
