@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-12T03:20:45.108Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-12T18:42:40.657Z",
   "lastPull": {
-    "id": 962,
-    "name": "bombirdier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+    "id": 811,
+    "name": "thwackey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
     "types": [
-      "flying",
-      "dark"
+      "grass"
     ],
-    "totalStats": 485,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-12T03:20:45.108Z"
+    "pulledAt": "2026-12-12T18:42:40.657Z"
   },
   "pulls": [
+    {
+      "id": 811,
+      "name": "thwackey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-12T18:42:40.657Z"
+    },
     {
       "id": 962,
       "name": "bombirdier",
@@ -119,17 +129,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-07T15:33:09.328Z"
-    },
-    {
-      "id": 336,
-      "name": "seviper",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/336.png",
-      "types": [
-        "poison"
-      ],
-      "totalStats": 458,
-      "grade": "R",
-      "pulledAt": "2026-12-07T04:11:44.516Z"
     }
   ],
   "pokemon": {
@@ -4039,10 +4038,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-04T09:55:03.008Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-04T09:55:03.008Z",
-      "lastPulledAt": "2026-12-04T09:55:03.008Z"
+      "lastPulledAt": "2026-12-12T18:42:40.657Z"
     },
     "813": {
       "id": 813,
