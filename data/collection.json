@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 390,
-  "updatedAt": "2026-12-13T07:45:19.015Z",
+  "totalPulls": 391,
+  "updatedAt": "2026-12-13T23:11:59.460Z",
   "lastPull": {
-    "id": 956,
-    "name": "espathra",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png",
+    "id": 460,
+    "name": "abomasnow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
     "types": [
-      "psychic"
+      "grass",
+      "ice"
     ],
-    "totalStats": 481,
+    "totalStats": 494,
     "grade": "R",
-    "pulledAt": "2026-12-13T07:45:19.015Z"
+    "pulledAt": "2026-12-13T23:11:59.460Z"
   },
   "pulls": [
+    {
+      "id": 460,
+      "name": "abomasnow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "totalStats": 494,
+      "grade": "R",
+      "pulledAt": "2026-12-13T23:11:59.460Z"
+    },
     {
       "id": 956,
       "name": "espathra",
@@ -117,17 +130,6 @@
       "totalStats": 260,
       "grade": "N",
       "pulledAt": "2026-12-08T15:53:33.469Z"
-    },
-    {
-      "id": 942,
-      "name": "maschiff",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 340,
-      "grade": "N",
-      "pulledAt": "2026-12-08T04:36:31.270Z"
     }
   ],
   "pokemon": {
@@ -2619,10 +2621,10 @@
       "totalStats": 494,
       "grade": "R",
       "pulledAt": "2026-11-23T00:13:27.440Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T00:13:27.440Z",
-      "lastPulledAt": "2026-11-23T00:13:27.440Z"
+      "lastPulledAt": "2026-12-13T23:11:59.460Z"
     },
     "465": {
       "id": 465,
