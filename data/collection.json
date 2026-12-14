@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-13T23:11:59.460Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-14T10:49:00.812Z",
   "lastPull": {
-    "id": 460,
-    "name": "abomasnow",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
+    "id": 137,
+    "name": "porygon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
     "types": [
-      "grass",
-      "ice"
+      "normal"
     ],
-    "totalStats": 494,
-    "grade": "R",
-    "pulledAt": "2026-12-13T23:11:59.460Z"
+    "totalStats": 395,
+    "grade": "N",
+    "pulledAt": "2026-12-14T10:49:00.812Z"
   },
   "pulls": [
+    {
+      "id": 137,
+      "name": "porygon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 395,
+      "grade": "N",
+      "pulledAt": "2026-12-14T10:49:00.812Z"
+    },
     {
       "id": 460,
       "name": "abomasnow",
@@ -118,18 +128,6 @@
       "totalStats": 254,
       "grade": "N",
       "pulledAt": "2026-12-09T01:37:14.230Z"
-    },
-    {
-      "id": 928,
-      "name": "smoliv",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
-      "types": [
-        "grass",
-        "normal"
-      ],
-      "totalStats": 260,
-      "grade": "N",
-      "pulledAt": "2026-12-08T15:53:33.469Z"
     }
   ],
   "pokemon": {
@@ -886,10 +884,10 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-11-14T16:44:48.455Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-14T16:44:48.455Z",
-      "lastPulledAt": "2026-11-14T16:44:48.455Z"
+      "lastPulledAt": "2026-12-14T10:49:00.812Z"
     },
     "138": {
       "id": 138,
