@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 393,
-  "updatedAt": "2026-12-15T08:01:47.886Z",
+  "totalPulls": 394,
+  "updatedAt": "2026-12-16T03:40:12.061Z",
   "lastPull": {
-    "id": 228,
-    "name": "houndour",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/228.png",
+    "id": 991,
+    "name": "iron-bundle",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png",
     "types": [
-      "dark",
-      "fire"
+      "ice",
+      "water"
     ],
-    "totalStats": 330,
-    "grade": "N",
-    "pulledAt": "2026-12-15T08:01:47.886Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-16T03:40:12.061Z"
   },
   "pulls": [
+    {
+      "id": 991,
+      "name": "iron-bundle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T03:40:12.061Z"
+    },
     {
       "id": 228,
       "name": "houndour",
@@ -118,18 +130,6 @@
       "totalStats": 498,
       "grade": "R",
       "pulledAt": "2026-12-10T04:32:21.459Z"
-    },
-    {
-      "id": 985,
-      "name": "scream-tail",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png",
-      "types": [
-        "fairy",
-        "psychic"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-09T13:36:05.007Z"
     }
   ],
   "pokemon": {
@@ -4886,6 +4886,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T21:42:52.223Z",
       "lastPulledAt": "2026-09-19T21:42:52.223Z"
+    },
+    "991": {
+      "id": 991,
+      "name": "iron-bundle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png",
+      "types": [
+        "ice",
+        "water"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T03:40:12.061Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T03:40:12.061Z",
+      "lastPulledAt": "2026-12-16T03:40:12.061Z"
     },
     "993": {
       "id": 993,
