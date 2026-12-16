@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 395,
-  "updatedAt": "2026-12-16T14:55:09.112Z",
+  "totalPulls": 396,
+  "updatedAt": "2026-12-16T22:28:50.582Z",
   "lastPull": {
-    "id": 867,
-    "name": "runerigus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
+    "id": 133,
+    "name": "eevee",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
     "types": [
-      "ground",
-      "ghost"
+      "normal"
     ],
-    "totalStats": 483,
-    "grade": "R",
-    "pulledAt": "2026-12-16T14:55:09.112Z"
+    "totalStats": 325,
+    "grade": "N",
+    "pulledAt": "2026-12-16T22:28:50.582Z"
   },
   "pulls": [
+    {
+      "id": 133,
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-16T22:28:50.582Z"
+    },
     {
       "id": 867,
       "name": "runerigus",
@@ -119,18 +129,6 @@
       "totalStats": 465,
       "grade": "R",
       "pulledAt": "2026-12-11T10:10:01.884Z"
-    },
-    {
-      "id": 248,
-      "name": "tyranitar",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
-      "types": [
-        "rock",
-        "dark"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-10T20:07:56.943Z"
     }
   ],
   "pokemon": {
@@ -831,6 +829,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-07T22:17:16.307Z",
       "lastPulledAt": "2026-10-07T22:17:16.307Z"
+    },
+    "133": {
+      "id": 133,
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 325,
+      "grade": "N",
+      "pulledAt": "2026-12-16T22:28:50.582Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T22:28:50.582Z",
+      "lastPulledAt": "2026-12-16T22:28:50.582Z"
     },
     "134": {
       "id": 134,
