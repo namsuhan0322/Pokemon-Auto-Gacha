@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-17T19:56:15.691Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-17T23:20:56.037Z",
   "lastPull": {
-    "id": 478,
-    "name": "froslass",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+    "id": 77,
+    "name": "ponyta",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
     "types": [
-      "ice",
-      "ghost"
+      "fire"
     ],
-    "totalStats": 480,
+    "totalStats": 410,
     "grade": "R",
-    "pulledAt": "2026-12-17T19:56:15.691Z"
+    "pulledAt": "2026-12-17T23:20:56.037Z"
   },
   "pulls": [
+    {
+      "id": 77,
+      "name": "ponyta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-17T23:20:56.037Z"
+    },
     {
       "id": 478,
       "name": "froslass",
@@ -117,18 +127,6 @@
       "totalStats": 395,
       "grade": "N",
       "pulledAt": "2026-12-14T10:49:00.812Z"
-    },
-    {
-      "id": 460,
-      "name": "abomasnow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
-      "types": [
-        "grass",
-        "ice"
-      ],
-      "totalStats": 494,
-      "grade": "R",
-      "pulledAt": "2026-12-13T23:11:59.460Z"
     }
   ],
   "pokemon": {
@@ -502,6 +500,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T07:57:27.983Z",
       "lastPulledAt": "2026-12-06T07:57:27.983Z"
+    },
+    "77": {
+      "id": 77,
+      "name": "ponyta",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-17T23:20:56.037Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T23:20:56.037Z",
+      "lastPulledAt": "2026-12-17T23:20:56.037Z"
     },
     "79": {
       "id": 79,
