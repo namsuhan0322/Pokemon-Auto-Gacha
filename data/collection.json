@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-17T02:42:26.163Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-17T08:55:20.792Z",
   "lastPull": {
-    "id": 107,
-    "name": "hitmonchan",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/107.png",
+    "id": 405,
+    "name": "luxray",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
     "types": [
-      "fighting"
+      "electric"
     ],
-    "totalStats": 455,
-    "grade": "R",
-    "pulledAt": "2026-12-17T02:42:26.163Z"
+    "totalStats": 523,
+    "grade": "SR",
+    "pulledAt": "2026-12-17T08:55:20.792Z"
   },
   "pulls": [
+    {
+      "id": 405,
+      "name": "luxray",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 523,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T08:55:20.792Z"
+    },
     {
       "id": 107,
       "name": "hitmonchan",
@@ -116,18 +127,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-12T18:42:40.657Z"
-    },
-    {
-      "id": 962,
-      "name": "bombirdier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
-      "types": [
-        "flying",
-        "dark"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-12T03:20:45.108Z"
     }
   ],
   "pokemon": {
@@ -2310,10 +2309,10 @@
       "totalStats": 523,
       "grade": "SR",
       "pulledAt": "2026-09-17T00:38:30.716Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T00:38:30.716Z",
-      "lastPulledAt": "2026-09-17T00:38:30.716Z"
+      "lastPulledAt": "2026-12-17T08:55:20.792Z"
     },
     "406": {
       "id": 406,
