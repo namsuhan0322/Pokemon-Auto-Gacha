@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 399,
-  "updatedAt": "2026-12-17T15:35:02.226Z",
+  "totalPulls": 400,
+  "updatedAt": "2026-12-17T19:56:15.691Z",
   "lastPull": {
-    "id": 489,
-    "name": "phione",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png",
+    "id": 478,
+    "name": "froslass",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
     "types": [
-      "water"
+      "ice",
+      "ghost"
     ],
     "totalStats": 480,
     "grade": "R",
-    "pulledAt": "2026-12-17T15:35:02.226Z"
+    "pulledAt": "2026-12-17T19:56:15.691Z"
   },
   "pulls": [
+    {
+      "id": 478,
+      "name": "froslass",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
+      "types": [
+        "ice",
+        "ghost"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-17T19:56:15.691Z"
+    },
     {
       "id": 489,
       "name": "phione",
@@ -116,17 +129,6 @@
       "totalStats": 494,
       "grade": "R",
       "pulledAt": "2026-12-13T23:11:59.460Z"
-    },
-    {
-      "id": 956,
-      "name": "espathra",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 481,
-      "grade": "R",
-      "pulledAt": "2026-12-13T07:45:19.015Z"
     }
   ],
   "pokemon": {
@@ -2741,10 +2743,10 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-10-20T21:52:15.461Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-20T21:52:15.461Z",
-      "lastPulledAt": "2026-11-12T08:50:12.809Z"
+      "lastPulledAt": "2026-12-17T19:56:15.691Z"
     },
     "479": {
       "id": 479,
