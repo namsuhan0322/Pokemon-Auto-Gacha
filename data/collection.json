@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 405,
-  "updatedAt": "2026-12-18T19:55:21.959Z",
+  "totalPulls": 406,
+  "updatedAt": "2026-12-18T23:18:36.764Z",
   "lastPull": {
-    "id": 316,
-    "name": "gulpin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+    "id": 464,
+    "name": "rhyperior",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png",
     "types": [
-      "poison"
+      "ground",
+      "rock"
     ],
-    "totalStats": 302,
-    "grade": "N",
-    "pulledAt": "2026-12-18T19:55:21.959Z"
+    "totalStats": 535,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T23:18:36.764Z"
   },
   "pulls": [
+    {
+      "id": 464,
+      "name": "rhyperior",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T23:18:36.764Z"
+    },
     {
       "id": 316,
       "name": "gulpin",
@@ -114,17 +127,6 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-12-17T02:42:26.163Z"
-    },
-    {
-      "id": 133,
-      "name": "eevee",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 325,
-      "grade": "N",
-      "pulledAt": "2026-12-16T22:28:50.582Z"
     }
   ],
   "pokemon": {
@@ -2711,6 +2713,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-23T00:13:27.440Z",
       "lastPulledAt": "2026-12-13T23:11:59.460Z"
+    },
+    "464": {
+      "id": 464,
+      "name": "rhyperior",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "totalStats": 535,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T23:18:36.764Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T23:18:36.764Z",
+      "lastPulledAt": "2026-12-18T23:18:36.764Z"
     },
     "465": {
       "id": 465,
