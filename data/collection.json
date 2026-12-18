@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-18T02:34:28.488Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-18T08:43:19.016Z",
   "lastPull": {
-    "id": 356,
-    "name": "dusclops",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png",
+    "id": 401,
+    "name": "kricketot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
     "types": [
-      "ghost"
+      "bug"
     ],
-    "totalStats": 455,
-    "grade": "R",
-    "pulledAt": "2026-12-18T02:34:28.488Z"
+    "totalStats": 194,
+    "grade": "N",
+    "pulledAt": "2026-12-18T08:43:19.016Z"
   },
   "pulls": [
+    {
+      "id": 401,
+      "name": "kricketot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 194,
+      "grade": "N",
+      "pulledAt": "2026-12-18T08:43:19.016Z"
+    },
     {
       "id": 356,
       "name": "dusclops",
@@ -115,18 +126,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-16T03:40:12.061Z"
-    },
-    {
-      "id": 228,
-      "name": "houndour",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/228.png",
-      "types": [
-        "dark",
-        "fire"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-15T08:01:47.886Z"
     }
   ],
   "pokemon": {
@@ -2313,6 +2312,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-06T20:12:32.718Z",
       "lastPulledAt": "2026-10-06T20:12:32.718Z"
+    },
+    "401": {
+      "id": 401,
+      "name": "kricketot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 194,
+      "grade": "N",
+      "pulledAt": "2026-12-18T08:43:19.016Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T08:43:19.016Z",
+      "lastPulledAt": "2026-12-18T08:43:19.016Z"
     },
     "403": {
       "id": 403,
