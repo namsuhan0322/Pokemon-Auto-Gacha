@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 401,
-  "updatedAt": "2026-12-17T23:20:56.037Z",
+  "totalPulls": 402,
+  "updatedAt": "2026-12-18T02:34:28.488Z",
   "lastPull": {
-    "id": 77,
-    "name": "ponyta",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
+    "id": 356,
+    "name": "dusclops",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png",
     "types": [
-      "fire"
+      "ghost"
     ],
-    "totalStats": 410,
+    "totalStats": 455,
     "grade": "R",
-    "pulledAt": "2026-12-17T23:20:56.037Z"
+    "pulledAt": "2026-12-18T02:34:28.488Z"
   },
   "pulls": [
+    {
+      "id": 356,
+      "name": "dusclops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-18T02:34:28.488Z"
+    },
     {
       "id": 77,
       "name": "ponyta",
@@ -116,17 +127,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-15T08:01:47.886Z"
-    },
-    {
-      "id": 137,
-      "name": "porygon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/137.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 395,
-      "grade": "N",
-      "pulledAt": "2026-12-14T10:49:00.812Z"
     }
   ],
   "pokemon": {
@@ -2111,6 +2111,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T05:21:58.278Z",
       "lastPulledAt": "2026-11-26T09:29:07.521Z"
+    },
+    "356": {
+      "id": 356,
+      "name": "dusclops",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-18T02:34:28.488Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T02:34:28.488Z",
+      "lastPulledAt": "2026-12-18T02:34:28.488Z"
     },
     "363": {
       "id": 363,
