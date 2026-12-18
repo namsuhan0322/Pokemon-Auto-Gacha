@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-18T08:43:19.016Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-18T15:23:28.666Z",
   "lastPull": {
-    "id": 401,
-    "name": "kricketot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/401.png",
+    "id": 589,
+    "name": "escavalier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
     "types": [
-      "bug"
+      "bug",
+      "steel"
     ],
-    "totalStats": 194,
-    "grade": "N",
-    "pulledAt": "2026-12-18T08:43:19.016Z"
+    "totalStats": 495,
+    "grade": "R",
+    "pulledAt": "2026-12-18T15:23:28.666Z"
   },
   "pulls": [
+    {
+      "id": 589,
+      "name": "escavalier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-18T15:23:28.666Z"
+    },
     {
       "id": 401,
       "name": "kricketot",
@@ -114,18 +127,6 @@
       "totalStats": 483,
       "grade": "R",
       "pulledAt": "2026-12-16T14:55:09.112Z"
-    },
-    {
-      "id": 991,
-      "name": "iron-bundle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png",
-      "types": [
-        "ice",
-        "water"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-16T03:40:12.061Z"
     }
   ],
   "pokemon": {
@@ -3249,10 +3250,10 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-10-18T21:52:12.745Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-18T21:52:12.745Z",
-      "lastPulledAt": "2026-10-18T21:52:12.745Z"
+      "lastPulledAt": "2026-12-18T15:23:28.666Z"
     },
     "592": {
       "id": 592,
