@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 404,
-  "updatedAt": "2026-12-18T15:23:28.666Z",
+  "totalPulls": 405,
+  "updatedAt": "2026-12-18T19:55:21.959Z",
   "lastPull": {
-    "id": 589,
-    "name": "escavalier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+    "id": 316,
+    "name": "gulpin",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
     "types": [
-      "bug",
-      "steel"
+      "poison"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-18T15:23:28.666Z"
+    "totalStats": 302,
+    "grade": "N",
+    "pulledAt": "2026-12-18T19:55:21.959Z"
   },
   "pulls": [
+    {
+      "id": 316,
+      "name": "gulpin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 302,
+      "grade": "N",
+      "pulledAt": "2026-12-18T19:55:21.959Z"
+    },
     {
       "id": 589,
       "name": "escavalier",
@@ -115,18 +125,6 @@
       "totalStats": 325,
       "grade": "N",
       "pulledAt": "2026-12-16T22:28:50.582Z"
-    },
-    {
-      "id": 867,
-      "name": "runerigus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/867.png",
-      "types": [
-        "ground",
-        "ghost"
-      ],
-      "totalStats": 483,
-      "grade": "R",
-      "pulledAt": "2026-12-16T14:55:09.112Z"
     }
   ],
   "pokemon": {
@@ -1973,6 +1971,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T03:56:10.228Z",
       "lastPulledAt": "2026-11-21T03:56:10.228Z"
+    },
+    "316": {
+      "id": 316,
+      "name": "gulpin",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/316.png",
+      "types": [
+        "poison"
+      ],
+      "totalStats": 302,
+      "grade": "N",
+      "pulledAt": "2026-12-18T19:55:21.959Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T19:55:21.959Z",
+      "lastPulledAt": "2026-12-18T19:55:21.959Z"
     },
     "318": {
       "id": 318,
