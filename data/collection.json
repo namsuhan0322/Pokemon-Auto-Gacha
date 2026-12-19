@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 410,
-  "updatedAt": "2026-12-19T18:18:54.741Z",
+  "totalPulls": 411,
+  "updatedAt": "2026-12-19T21:29:35.484Z",
   "lastPull": {
-    "id": 441,
-    "name": "chatot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png",
+    "id": 168,
+    "name": "ariados",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
     "types": [
-      "normal",
-      "flying"
+      "bug",
+      "poison"
     ],
-    "totalStats": 411,
+    "totalStats": 400,
     "grade": "R",
-    "pulledAt": "2026-12-19T18:18:54.741Z"
+    "pulledAt": "2026-12-19T21:29:35.484Z"
   },
   "pulls": [
+    {
+      "id": 168,
+      "name": "ariados",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-19T21:29:35.484Z"
+    },
     {
       "id": 441,
       "name": "chatot",
@@ -116,17 +128,6 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-12-18T02:34:28.488Z"
-    },
-    {
-      "id": 77,
-      "name": "ponyta",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/77.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-17T23:20:56.037Z"
     }
   ],
   "pokemon": {
@@ -1148,6 +1149,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T13:47:57.796Z",
       "lastPulledAt": "2026-10-01T13:47:57.796Z"
+    },
+    "168": {
+      "id": 168,
+      "name": "ariados",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 400,
+      "grade": "R",
+      "pulledAt": "2026-12-19T21:29:35.484Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T21:29:35.484Z",
+      "lastPulledAt": "2026-12-19T21:29:35.484Z"
     },
     "172": {
       "id": 172,
