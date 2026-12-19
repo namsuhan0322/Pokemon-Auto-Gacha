@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 407,
-  "updatedAt": "2026-12-19T02:19:52.604Z",
+  "totalPulls": 408,
+  "updatedAt": "2026-12-19T08:09:05.134Z",
   "lastPull": {
-    "id": 191,
-    "name": "sunkern",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
+    "id": 402,
+    "name": "kricketune",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
     "types": [
-      "grass"
+      "bug"
     ],
-    "totalStats": 180,
+    "totalStats": 384,
     "grade": "N",
-    "pulledAt": "2026-12-19T02:19:52.604Z"
+    "pulledAt": "2026-12-19T08:09:05.134Z"
   },
   "pulls": [
+    {
+      "id": 402,
+      "name": "kricketune",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 384,
+      "grade": "N",
+      "pulledAt": "2026-12-19T08:09:05.134Z"
+    },
     {
       "id": 191,
       "name": "sunkern",
@@ -115,17 +126,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-17T15:35:02.226Z"
-    },
-    {
-      "id": 405,
-      "name": "luxray",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 523,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T08:55:20.792Z"
     }
   ],
   "pokemon": {
@@ -2357,6 +2357,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-18T08:43:19.016Z",
       "lastPulledAt": "2026-12-18T08:43:19.016Z"
+    },
+    "402": {
+      "id": 402,
+      "name": "kricketune",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 384,
+      "grade": "N",
+      "pulledAt": "2026-12-19T08:09:05.134Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T08:09:05.134Z",
+      "lastPulledAt": "2026-12-19T08:09:05.134Z"
     },
     "403": {
       "id": 403,
