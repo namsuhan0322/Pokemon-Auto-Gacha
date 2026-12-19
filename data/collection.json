@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-19T08:09:05.134Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-19T14:05:16.302Z",
   "lastPull": {
-    "id": 402,
-    "name": "kricketune",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
+    "id": 4,
+    "name": "charmander",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
     "types": [
-      "bug"
+      "fire"
     ],
-    "totalStats": 384,
+    "totalStats": 309,
     "grade": "N",
-    "pulledAt": "2026-12-19T08:09:05.134Z"
+    "pulledAt": "2026-12-19T14:05:16.302Z"
   },
   "pulls": [
+    {
+      "id": 4,
+      "name": "charmander",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-19T14:05:16.302Z"
+    },
     {
       "id": 402,
       "name": "kricketune",
@@ -115,17 +126,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-17T19:56:15.691Z"
-    },
-    {
-      "id": 489,
-      "name": "phione",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/489.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-17T15:35:02.226Z"
     }
   ],
   "pokemon": {
@@ -144,6 +144,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T16:37:42.271Z",
       "lastPulledAt": "2026-09-29T16:37:42.271Z"
+    },
+    "4": {
+      "id": 4,
+      "name": "charmander",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-12-19T14:05:16.302Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T14:05:16.302Z",
+      "lastPulledAt": "2026-12-19T14:05:16.302Z"
     },
     "6": {
       "id": 6,
