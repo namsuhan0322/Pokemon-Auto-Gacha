@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 409,
-  "updatedAt": "2026-12-19T14:05:16.302Z",
+  "totalPulls": 410,
+  "updatedAt": "2026-12-19T18:18:54.741Z",
   "lastPull": {
-    "id": 4,
-    "name": "charmander",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "id": 441,
+    "name": "chatot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png",
     "types": [
-      "fire"
+      "normal",
+      "flying"
     ],
-    "totalStats": 309,
-    "grade": "N",
-    "pulledAt": "2026-12-19T14:05:16.302Z"
+    "totalStats": 411,
+    "grade": "R",
+    "pulledAt": "2026-12-19T18:18:54.741Z"
   },
   "pulls": [
+    {
+      "id": 441,
+      "name": "chatot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 411,
+      "grade": "R",
+      "pulledAt": "2026-12-19T18:18:54.741Z"
+    },
     {
       "id": 4,
       "name": "charmander",
@@ -114,18 +127,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-17T23:20:56.037Z"
-    },
-    {
-      "id": 478,
-      "name": "froslass",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
-      "types": [
-        "ice",
-        "ghost"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-17T19:56:15.691Z"
     }
   ],
   "pokemon": {
@@ -2645,10 +2646,10 @@
       "totalStats": 411,
       "grade": "R",
       "pulledAt": "2026-11-21T23:46:28.995Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T23:46:28.995Z",
-      "lastPulledAt": "2026-11-21T23:46:28.995Z"
+      "lastPulledAt": "2026-12-19T18:18:54.741Z"
     },
     "446": {
       "id": 446,
