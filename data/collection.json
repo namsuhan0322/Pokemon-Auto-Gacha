@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 411,
-  "updatedAt": "2026-12-19T21:29:35.484Z",
+  "totalPulls": 412,
+  "updatedAt": "2026-12-19T23:58:15.731Z",
   "lastPull": {
-    "id": 168,
-    "name": "ariados",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
+    "id": 187,
+    "name": "hoppip",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png",
     "types": [
-      "bug",
-      "poison"
+      "grass",
+      "flying"
     ],
-    "totalStats": 400,
-    "grade": "R",
-    "pulledAt": "2026-12-19T21:29:35.484Z"
+    "totalStats": 250,
+    "grade": "N",
+    "pulledAt": "2026-12-19T23:58:15.731Z"
   },
   "pulls": [
+    {
+      "id": 187,
+      "name": "hoppip",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/187.png",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-19T23:58:15.731Z"
+    },
     {
       "id": 168,
       "name": "ariados",
@@ -117,17 +129,6 @@
       "totalStats": 194,
       "grade": "N",
       "pulledAt": "2026-12-18T08:43:19.016Z"
-    },
-    {
-      "id": 356,
-      "name": "dusclops",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/356.png",
-      "types": [
-        "ghost"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-18T02:34:28.488Z"
     }
   ],
   "pokemon": {
@@ -1285,10 +1286,10 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-11-02T08:47:03.386Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-02T08:47:03.386Z",
-      "lastPulledAt": "2026-11-02T08:47:03.386Z"
+      "lastPulledAt": "2026-12-19T23:58:15.731Z"
     },
     "189": {
       "id": 189,
