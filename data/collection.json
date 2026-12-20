@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-20T19:37:18.133Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-20T22:47:35.677Z",
   "lastPull": {
-    "id": 92,
-    "name": "gastly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+    "id": 938,
+    "name": "tadbulb",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
     "types": [
-      "ghost",
-      "poison"
+      "electric"
     ],
-    "totalStats": 310,
+    "totalStats": 272,
     "grade": "N",
-    "pulledAt": "2026-12-20T19:37:18.133Z"
+    "pulledAt": "2026-12-20T22:47:35.677Z"
   },
   "pulls": [
+    {
+      "id": 938,
+      "name": "tadbulb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 272,
+      "grade": "N",
+      "pulledAt": "2026-12-20T22:47:35.677Z"
+    },
     {
       "id": 92,
       "name": "gastly",
@@ -120,17 +130,6 @@
       "totalStats": 384,
       "grade": "N",
       "pulledAt": "2026-12-19T08:09:05.134Z"
-    },
-    {
-      "id": 191,
-      "name": "sunkern",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/191.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 180,
-      "grade": "N",
-      "pulledAt": "2026-12-19T02:19:52.604Z"
     }
   ],
   "pokemon": {
@@ -4898,6 +4897,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T23:49:08.207Z",
       "lastPulledAt": "2026-10-12T23:49:08.207Z"
+    },
+    "938": {
+      "id": 938,
+      "name": "tadbulb",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 272,
+      "grade": "N",
+      "pulledAt": "2026-12-20T22:47:35.677Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T22:47:35.677Z",
+      "lastPulledAt": "2026-12-20T22:47:35.677Z"
     },
     "941": {
       "id": 941,
