@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 413,
-  "updatedAt": "2026-12-20T04:16:19.364Z",
+  "totalPulls": 414,
+  "updatedAt": "2026-12-20T10:13:46.769Z",
   "lastPull": {
-    "id": 144,
-    "name": "articuno",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png",
+    "id": 580,
+    "name": "ducklett",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
     "types": [
-      "ice",
+      "water",
       "flying"
     ],
-    "totalStats": 580,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T04:16:19.364Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-20T10:13:46.769Z"
   },
   "pulls": [
+    {
+      "id": 580,
+      "name": "ducklett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-20T10:13:46.769Z"
+    },
     {
       "id": 144,
       "name": "articuno",
@@ -118,18 +130,6 @@
       "totalStats": 302,
       "grade": "N",
       "pulledAt": "2026-12-18T19:55:21.959Z"
-    },
-    {
-      "id": 589,
-      "name": "escavalier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
-      "types": [
-        "bug",
-        "steel"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-18T15:23:28.666Z"
     }
   ],
   "pokemon": {
@@ -3299,10 +3299,10 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-09-20T18:38:13.342Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T18:38:13.342Z",
-      "lastPulledAt": "2026-09-20T18:38:13.342Z"
+      "lastPulledAt": "2026-12-20T10:13:46.769Z"
     },
     "582": {
       "id": 582,
