@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-20T15:42:25.858Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-20T19:37:18.133Z",
   "lastPull": {
-    "id": 1003,
-    "name": "ting-lu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
+    "id": 92,
+    "name": "gastly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
     "types": [
-      "dark",
-      "ground"
+      "ghost",
+      "poison"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T15:42:25.858Z"
+    "totalStats": 310,
+    "grade": "N",
+    "pulledAt": "2026-12-20T19:37:18.133Z"
   },
   "pulls": [
+    {
+      "id": 92,
+      "name": "gastly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-20T19:37:18.133Z"
+    },
     {
       "id": 1003,
       "name": "ting-lu",
@@ -119,18 +131,6 @@
       "totalStats": 180,
       "grade": "N",
       "pulledAt": "2026-12-19T02:19:52.604Z"
-    },
-    {
-      "id": 464,
-      "name": "rhyperior",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/464.png",
-      "types": [
-        "ground",
-        "rock"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-12-18T23:18:36.764Z"
     }
   ],
   "pokemon": {
@@ -660,6 +660,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T01:52:55.870Z",
       "lastPulledAt": "2026-10-15T01:52:55.870Z"
+    },
+    "92": {
+      "id": 92,
+      "name": "gastly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-12-20T19:37:18.133Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T19:37:18.133Z",
+      "lastPulledAt": "2026-12-20T19:37:18.133Z"
     },
     "93": {
       "id": 93,
