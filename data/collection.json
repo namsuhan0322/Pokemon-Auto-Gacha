@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 417,
-  "updatedAt": "2026-12-20T22:47:35.677Z",
+  "totalPulls": 418,
+  "updatedAt": "2026-12-21T01:36:27.835Z",
   "lastPull": {
-    "id": 938,
-    "name": "tadbulb",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+    "id": 405,
+    "name": "luxray",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
     "types": [
       "electric"
     ],
-    "totalStats": 272,
-    "grade": "N",
-    "pulledAt": "2026-12-20T22:47:35.677Z"
+    "totalStats": 523,
+    "grade": "SR",
+    "pulledAt": "2026-12-21T01:36:27.835Z"
   },
   "pulls": [
+    {
+      "id": 405,
+      "name": "luxray",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 523,
+      "grade": "SR",
+      "pulledAt": "2026-12-21T01:36:27.835Z"
+    },
     {
       "id": 938,
       "name": "tadbulb",
@@ -119,17 +130,6 @@
       "totalStats": 309,
       "grade": "N",
       "pulledAt": "2026-12-19T14:05:16.302Z"
-    },
-    {
-      "id": 402,
-      "name": "kricketune",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/402.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 384,
-      "grade": "N",
-      "pulledAt": "2026-12-19T08:09:05.134Z"
     }
   ],
   "pokemon": {
@@ -2449,10 +2449,10 @@
       "totalStats": 523,
       "grade": "SR",
       "pulledAt": "2026-09-17T00:38:30.716Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T00:38:30.716Z",
-      "lastPulledAt": "2026-12-17T08:55:20.792Z"
+      "lastPulledAt": "2026-12-21T01:36:27.835Z"
     },
     "406": {
       "id": 406,
