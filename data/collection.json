@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 419,
-  "updatedAt": "2026-12-21T07:51:06.145Z",
+  "totalPulls": 420,
+  "updatedAt": "2026-12-21T17:29:56.904Z",
   "lastPull": {
-    "id": 948,
-    "name": "toedscool",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
+    "id": 707,
+    "name": "klefki",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png",
     "types": [
-      "ground",
-      "grass"
+      "steel",
+      "fairy"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-21T07:51:06.145Z"
+    "totalStats": 470,
+    "grade": "R",
+    "pulledAt": "2026-12-21T17:29:56.904Z"
   },
   "pulls": [
+    {
+      "id": 707,
+      "name": "klefki",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-21T17:29:56.904Z"
+    },
     {
       "id": 948,
       "name": "toedscool",
@@ -120,18 +132,6 @@
       "totalStats": 400,
       "grade": "R",
       "pulledAt": "2026-12-19T21:29:35.484Z"
-    },
-    {
-      "id": 441,
-      "name": "chatot",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/441.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 411,
-      "grade": "R",
-      "pulledAt": "2026-12-19T18:18:54.741Z"
     }
   ],
   "pokemon": {
@@ -3880,6 +3880,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T20:33:19.467Z",
       "lastPulledAt": "2026-09-25T20:33:19.467Z"
+    },
+    "707": {
+      "id": 707,
+      "name": "klefki",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png",
+      "types": [
+        "steel",
+        "fairy"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-21T17:29:56.904Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T17:29:56.904Z",
+      "lastPulledAt": "2026-12-21T17:29:56.904Z"
     },
     "710": {
       "id": 710,
