@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 420,
-  "updatedAt": "2026-12-21T17:29:56.904Z",
+  "totalPulls": 421,
+  "updatedAt": "2026-12-21T23:46:18.227Z",
   "lastPull": {
-    "id": 707,
-    "name": "klefki",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png",
+    "id": 348,
+    "name": "armaldo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
     "types": [
-      "steel",
-      "fairy"
+      "rock",
+      "bug"
     ],
-    "totalStats": 470,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-21T17:29:56.904Z"
+    "pulledAt": "2026-12-21T23:46:18.227Z"
   },
   "pulls": [
+    {
+      "id": 348,
+      "name": "armaldo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-21T23:46:18.227Z"
+    },
     {
       "id": 707,
       "name": "klefki",
@@ -120,18 +132,6 @@
       "totalStats": 250,
       "grade": "N",
       "pulledAt": "2026-12-19T23:58:15.731Z"
-    },
-    {
-      "id": 168,
-      "name": "ariados",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/168.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 400,
-      "grade": "R",
-      "pulledAt": "2026-12-19T21:29:35.484Z"
     }
   ],
   "pokemon": {
@@ -2148,6 +2148,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T21:10:48.679Z",
       "lastPulledAt": "2026-10-11T14:16:31.137Z"
+    },
+    "348": {
+      "id": 348,
+      "name": "armaldo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
+      "types": [
+        "rock",
+        "bug"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-21T23:46:18.227Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T23:46:18.227Z",
+      "lastPulledAt": "2026-12-21T23:46:18.227Z"
     },
     "349": {
       "id": 349,
