@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-22T18:41:33.600Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-22T23:35:20.724Z",
   "lastPull": {
-    "id": 273,
-    "name": "seedot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
+    "id": 38,
+    "name": "ninetales",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
     "types": [
-      "grass"
+      "fire"
     ],
-    "totalStats": 220,
-    "grade": "N",
-    "pulledAt": "2026-12-22T18:41:33.600Z"
+    "totalStats": 505,
+    "grade": "SR",
+    "pulledAt": "2026-12-22T23:35:20.724Z"
   },
   "pulls": [
+    {
+      "id": 38,
+      "name": "ninetales",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T23:35:20.724Z"
+    },
     {
       "id": 273,
       "name": "seedot",
@@ -116,18 +127,6 @@
       "totalStats": 310,
       "grade": "N",
       "pulledAt": "2026-12-20T19:37:18.133Z"
-    },
-    {
-      "id": 1003,
-      "name": "ting-lu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
-      "types": [
-        "dark",
-        "ground"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T15:42:25.858Z"
     }
   ],
   "pokemon": {
@@ -316,6 +315,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T19:04:00.323Z",
       "lastPulledAt": "2026-09-27T19:04:00.323Z"
+    },
+    "38": {
+      "id": 38,
+      "name": "ninetales",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-22T23:35:20.724Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T23:35:20.724Z",
+      "lastPulledAt": "2026-12-22T23:35:20.724Z"
     },
     "42": {
       "id": 42,
