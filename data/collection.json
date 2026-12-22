@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 423,
-  "updatedAt": "2026-12-22T11:55:24.152Z",
+  "totalPulls": 424,
+  "updatedAt": "2026-12-22T18:41:33.600Z",
   "lastPull": {
-    "id": 358,
-    "name": "chimecho",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png",
+    "id": 273,
+    "name": "seedot",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
     "types": [
-      "psychic"
+      "grass"
     ],
-    "totalStats": 455,
-    "grade": "R",
-    "pulledAt": "2026-12-22T11:55:24.152Z"
+    "totalStats": 220,
+    "grade": "N",
+    "pulledAt": "2026-12-22T18:41:33.600Z"
   },
   "pulls": [
+    {
+      "id": 273,
+      "name": "seedot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-22T18:41:33.600Z"
+    },
     {
       "id": 358,
       "name": "chimecho",
@@ -117,18 +128,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-20T15:42:25.858Z"
-    },
-    {
-      "id": 580,
-      "name": "ducklett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/580.png",
-      "types": [
-        "water",
-        "flying"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-20T10:13:46.769Z"
     }
   ],
   "pokemon": {
@@ -1801,6 +1800,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-02T23:18:26.690Z",
       "lastPulledAt": "2026-11-17T14:06:25.199Z"
+    },
+    "273": {
+      "id": 273,
+      "name": "seedot",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-22T18:41:33.600Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-22T18:41:33.600Z",
+      "lastPulledAt": "2026-12-22T18:41:33.600Z"
     },
     "274": {
       "id": 274,
