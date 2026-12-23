@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 425,
-  "updatedAt": "2026-12-22T23:35:20.724Z",
+  "totalPulls": 426,
+  "updatedAt": "2026-12-23T03:37:22.184Z",
   "lastPull": {
-    "id": 38,
-    "name": "ninetales",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
+    "id": 506,
+    "name": "lillipup",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
     "types": [
-      "fire"
+      "normal"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T23:35:20.724Z"
+    "totalStats": 275,
+    "grade": "N",
+    "pulledAt": "2026-12-23T03:37:22.184Z"
   },
   "pulls": [
+    {
+      "id": 506,
+      "name": "lillipup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-12-23T03:37:22.184Z"
+    },
     {
       "id": 38,
       "name": "ninetales",
@@ -115,18 +126,6 @@
       "totalStats": 272,
       "grade": "N",
       "pulledAt": "2026-12-20T22:47:35.677Z"
-    },
-    {
-      "id": 92,
-      "name": "gastly",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png",
-      "types": [
-        "ghost",
-        "poison"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-20T19:37:18.133Z"
     }
   ],
   "pokemon": {
@@ -3114,6 +3113,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T14:46:00.230Z",
       "lastPulledAt": "2026-09-19T14:46:00.230Z"
+    },
+    "506": {
+      "id": 506,
+      "name": "lillipup",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/506.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 275,
+      "grade": "N",
+      "pulledAt": "2026-12-23T03:37:22.184Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-23T03:37:22.184Z",
+      "lastPulledAt": "2026-12-23T03:37:22.184Z"
     },
     "510": {
       "id": 510,
