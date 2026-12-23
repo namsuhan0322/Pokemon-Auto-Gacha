@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 428,
-  "updatedAt": "2026-12-23T17:42:01.096Z",
+  "totalPulls": 429,
+  "updatedAt": "2026-12-23T22:15:32.911Z",
   "lastPull": {
-    "id": 695,
-    "name": "heliolisk",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
+    "id": 993,
+    "name": "iron-jugulis",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
     "types": [
-      "electric",
-      "normal"
+      "dark",
+      "flying"
     ],
-    "totalStats": 481,
-    "grade": "R",
-    "pulledAt": "2026-12-23T17:42:01.096Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-23T22:15:32.911Z"
   },
   "pulls": [
+    {
+      "id": 993,
+      "name": "iron-jugulis",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T22:15:32.911Z"
+    },
     {
       "id": 695,
       "name": "heliolisk",
@@ -117,18 +129,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-21T17:29:56.904Z"
-    },
-    {
-      "id": 948,
-      "name": "toedscool",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
-      "types": [
-        "ground",
-        "grass"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-12-21T07:51:06.145Z"
     }
   ],
   "pokemon": {
@@ -5251,10 +5251,10 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-10-10T02:42:10.845Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T02:42:10.845Z",
-      "lastPulledAt": "2026-10-10T02:42:10.845Z"
+      "lastPulledAt": "2026-12-23T22:15:32.911Z"
     },
     "994": {
       "id": 994,
