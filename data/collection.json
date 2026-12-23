@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 427,
-  "updatedAt": "2026-12-23T10:52:27.184Z",
+  "totalPulls": 428,
+  "updatedAt": "2026-12-23T17:42:01.096Z",
   "lastPull": {
-    "id": 721,
-    "name": "volcanion",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
+    "id": 695,
+    "name": "heliolisk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
     "types": [
-      "fire",
-      "water"
+      "electric",
+      "normal"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-23T10:52:27.184Z"
+    "totalStats": 481,
+    "grade": "R",
+    "pulledAt": "2026-12-23T17:42:01.096Z"
   },
   "pulls": [
+    {
+      "id": 695,
+      "name": "heliolisk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
+      "types": [
+        "electric",
+        "normal"
+      ],
+      "totalStats": 481,
+      "grade": "R",
+      "pulledAt": "2026-12-23T17:42:01.096Z"
+    },
     {
       "id": 721,
       "name": "volcanion",
@@ -117,17 +129,6 @@
       "totalStats": 335,
       "grade": "N",
       "pulledAt": "2026-12-21T07:51:06.145Z"
-    },
-    {
-      "id": 405,
-      "name": "luxray",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/405.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 523,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T01:36:27.835Z"
     }
   ],
   "pokemon": {
@@ -3870,10 +3871,10 @@
       "totalStats": 481,
       "grade": "R",
       "pulledAt": "2026-11-15T23:53:42.323Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-15T23:53:42.323Z",
-      "lastPulledAt": "2026-11-15T23:53:42.323Z"
+      "lastPulledAt": "2026-12-23T17:42:01.096Z"
     },
     "697": {
       "id": 697,
