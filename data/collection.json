@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 432,
-  "updatedAt": "2026-12-24T16:44:16.971Z",
+  "totalPulls": 433,
+  "updatedAt": "2026-12-24T21:37:31.215Z",
   "lastPull": {
-    "id": 380,
-    "name": "latias",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png",
+    "id": 251,
+    "name": "celebi",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
     "types": [
-      "dragon",
-      "psychic"
+      "psychic",
+      "grass"
     ],
     "totalStats": 600,
     "grade": "SSR",
-    "pulledAt": "2026-12-24T16:44:16.971Z"
+    "pulledAt": "2026-12-24T21:37:31.215Z"
   },
   "pulls": [
+    {
+      "id": 251,
+      "name": "celebi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
+      "types": [
+        "psychic",
+        "grass"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-24T21:37:31.215Z"
+    },
     {
       "id": 380,
       "name": "latias",
@@ -118,17 +130,6 @@
       "totalStats": 220,
       "grade": "N",
       "pulledAt": "2026-12-22T18:41:33.600Z"
-    },
-    {
-      "id": 358,
-      "name": "chimecho",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/358.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-22T11:55:24.152Z"
     }
   ],
   "pokemon": {
@@ -1671,10 +1672,10 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-10-22T15:36:29.844Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T15:36:29.844Z",
-      "lastPulledAt": "2026-10-22T15:36:29.844Z"
+      "lastPulledAt": "2026-12-24T21:37:31.215Z"
     },
     "254": {
       "id": 254,
