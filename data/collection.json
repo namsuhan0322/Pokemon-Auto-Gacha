@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-24T02:42:17.537Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-24T09:28:12.063Z",
   "lastPull": {
-    "id": 966,
-    "name": "revavroom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png",
+    "id": 35,
+    "name": "clefairy",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
     "types": [
-      "steel",
-      "poison"
+      "fairy"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T02:42:17.537Z"
+    "totalStats": 323,
+    "grade": "N",
+    "pulledAt": "2026-12-24T09:28:12.063Z"
   },
   "pulls": [
+    {
+      "id": 35,
+      "name": "clefairy",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 323,
+      "grade": "N",
+      "pulledAt": "2026-12-24T09:28:12.063Z"
+    },
     {
       "id": 966,
       "name": "revavroom",
@@ -117,18 +127,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-22T04:21:02.386Z"
-    },
-    {
-      "id": 348,
-      "name": "armaldo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/348.png",
-      "types": [
-        "rock",
-        "bug"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-21T23:46:18.227Z"
     }
   ],
   "pokemon": {
@@ -283,10 +281,10 @@
       "totalStats": 323,
       "grade": "N",
       "pulledAt": "2026-10-04T14:21:26.451Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-04T14:21:26.451Z",
-      "lastPulledAt": "2026-10-04T14:21:26.451Z"
+      "lastPulledAt": "2026-12-24T09:28:12.063Z"
     },
     "36": {
       "id": 36,
