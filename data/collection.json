@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 429,
-  "updatedAt": "2026-12-23T22:15:32.911Z",
+  "totalPulls": 430,
+  "updatedAt": "2026-12-24T02:42:17.537Z",
   "lastPull": {
-    "id": 993,
-    "name": "iron-jugulis",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
+    "id": 966,
+    "name": "revavroom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png",
     "types": [
-      "dark",
-      "flying"
+      "steel",
+      "poison"
     ],
-    "totalStats": 570,
+    "totalStats": 500,
     "grade": "SR",
-    "pulledAt": "2026-12-23T22:15:32.911Z"
+    "pulledAt": "2026-12-24T02:42:17.537Z"
   },
   "pulls": [
+    {
+      "id": 966,
+      "name": "revavroom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png",
+      "types": [
+        "steel",
+        "poison"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T02:42:17.537Z"
+    },
     {
       "id": 993,
       "name": "iron-jugulis",
@@ -117,18 +129,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-21T23:46:18.227Z"
-    },
-    {
-      "id": 707,
-      "name": "klefki",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/707.png",
-      "types": [
-        "steel",
-        "fairy"
-      ],
-      "totalStats": 470,
-      "grade": "R",
-      "pulledAt": "2026-12-21T17:29:56.904Z"
     }
   ],
   "pokemon": {
@@ -5144,6 +5144,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-12T01:48:51.245Z",
       "lastPulledAt": "2026-10-12T01:48:51.245Z"
+    },
+    "966": {
+      "id": 966,
+      "name": "revavroom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png",
+      "types": [
+        "steel",
+        "poison"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T02:42:17.537Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T02:42:17.537Z",
+      "lastPulledAt": "2026-12-24T02:42:17.537Z"
     },
     "973": {
       "id": 973,
