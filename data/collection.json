@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 436,
-  "updatedAt": "2026-12-25T15:46:31.694Z",
+  "totalPulls": 437,
+  "updatedAt": "2026-12-25T20:55:28.598Z",
   "lastPull": {
-    "id": 969,
-    "name": "glimmet",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
+    "id": 78,
+    "name": "rapidash",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
     "types": [
-      "rock",
-      "poison"
+      "fire"
     ],
-    "totalStats": 350,
-    "grade": "N",
-    "pulledAt": "2026-12-25T15:46:31.694Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T20:55:28.598Z"
   },
   "pulls": [
+    {
+      "id": 78,
+      "name": "rapidash",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T20:55:28.598Z"
+    },
     {
       "id": 969,
       "name": "glimmet",
@@ -120,18 +130,6 @@
       "totalStats": 481,
       "grade": "R",
       "pulledAt": "2026-12-23T17:42:01.096Z"
-    },
-    {
-      "id": 721,
-      "name": "volcanion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/721.png",
-      "types": [
-        "fire",
-        "water"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-23T10:52:27.184Z"
     }
   ],
   "pokemon": {
@@ -550,6 +548,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-17T23:20:56.037Z",
       "lastPulledAt": "2026-12-17T23:20:56.037Z"
+    },
+    "78": {
+      "id": 78,
+      "name": "rapidash",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T20:55:28.598Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T20:55:28.598Z",
+      "lastPulledAt": "2026-12-25T20:55:28.598Z"
     },
     "79": {
       "id": 79,
