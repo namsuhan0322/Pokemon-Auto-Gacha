@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 433,
-  "updatedAt": "2026-12-24T21:37:31.215Z",
+  "totalPulls": 434,
+  "updatedAt": "2026-12-25T01:47:02.661Z",
   "lastPull": {
-    "id": 251,
-    "name": "celebi",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/251.png",
+    "id": 368,
+    "name": "gorebyss",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
     "types": [
-      "psychic",
-      "grass"
+      "water"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-24T21:37:31.215Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-25T01:47:02.661Z"
   },
   "pulls": [
+    {
+      "id": 368,
+      "name": "gorebyss",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-25T01:47:02.661Z"
+    },
     {
       "id": 251,
       "name": "celebi",
@@ -119,17 +129,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-22T23:35:20.724Z"
-    },
-    {
-      "id": 273,
-      "name": "seedot",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/273.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 220,
-      "grade": "N",
-      "pulledAt": "2026-12-22T18:41:33.600Z"
     }
   ],
   "pokemon": {
@@ -2314,6 +2313,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-09T21:17:32.766Z",
       "lastPulledAt": "2026-11-09T21:17:32.766Z"
+    },
+    "368": {
+      "id": 368,
+      "name": "gorebyss",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-25T01:47:02.661Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T01:47:02.661Z",
+      "lastPulledAt": "2026-12-25T01:47:02.661Z"
     },
     "370": {
       "id": 370,
