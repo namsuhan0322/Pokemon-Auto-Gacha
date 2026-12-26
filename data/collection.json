@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-26T00:51:17.371Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-26T06:56:22.372Z",
   "lastPull": {
-    "id": 789,
-    "name": "cosmog",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
+    "id": 16,
+    "name": "pidgey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
     "types": [
-      "psychic"
+      "normal",
+      "flying"
     ],
-    "totalStats": 200,
+    "totalStats": 251,
     "grade": "N",
-    "pulledAt": "2026-12-26T00:51:17.371Z"
+    "pulledAt": "2026-12-26T06:56:22.372Z"
   },
   "pulls": [
+    {
+      "id": 16,
+      "name": "pidgey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 251,
+      "grade": "N",
+      "pulledAt": "2026-12-26T06:56:22.372Z"
+    },
     {
       "id": 789,
       "name": "cosmog",
@@ -117,18 +130,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-24T02:42:17.537Z"
-    },
-    {
-      "id": 993,
-      "name": "iron-jugulis",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
-      "types": [
-        "dark",
-        "flying"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T22:15:32.911Z"
     }
   ],
   "pokemon": {
@@ -178,6 +179,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T18:59:01.614Z",
       "lastPulledAt": "2026-10-11T18:59:01.614Z"
+    },
+    "16": {
+      "id": 16,
+      "name": "pidgey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 251,
+      "grade": "N",
+      "pulledAt": "2026-12-26T06:56:22.372Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T06:56:22.372Z",
+      "lastPulledAt": "2026-12-26T06:56:22.372Z"
     },
     "17": {
       "id": 17,
