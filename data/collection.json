@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-26T13:57:33.108Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-26T18:40:06.731Z",
   "lastPull": {
-    "id": 209,
-    "name": "snubbull",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
+    "id": 795,
+    "name": "pheromosa",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png",
     "types": [
-      "fairy"
+      "bug",
+      "fighting"
     ],
-    "totalStats": 300,
-    "grade": "N",
-    "pulledAt": "2026-12-26T13:57:33.108Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-26T18:40:06.731Z"
   },
   "pulls": [
+    {
+      "id": 795,
+      "name": "pheromosa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T18:40:06.731Z"
+    },
     {
       "id": 209,
       "name": "snubbull",
@@ -117,17 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-24T16:44:16.971Z"
-    },
-    {
-      "id": 35,
-      "name": "clefairy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/35.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 323,
-      "grade": "N",
-      "pulledAt": "2026-12-24T09:28:12.063Z"
     }
   ],
   "pokemon": {
@@ -4394,6 +4396,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-03T21:52:51.369Z",
       "lastPulledAt": "2026-11-03T21:52:51.369Z"
+    },
+    "795": {
+      "id": 795,
+      "name": "pheromosa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png",
+      "types": [
+        "bug",
+        "fighting"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-26T18:40:06.731Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T18:40:06.731Z",
+      "lastPulledAt": "2026-12-26T18:40:06.731Z"
     },
     "796": {
       "id": 796,
