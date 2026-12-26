@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 441,
-  "updatedAt": "2026-12-26T18:40:06.731Z",
+  "totalPulls": 442,
+  "updatedAt": "2026-12-26T22:26:01.314Z",
   "lastPull": {
-    "id": 795,
-    "name": "pheromosa",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png",
+    "id": 368,
+    "name": "gorebyss",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
     "types": [
-      "bug",
-      "fighting"
+      "water"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-26T18:40:06.731Z"
+    "totalStats": 485,
+    "grade": "R",
+    "pulledAt": "2026-12-26T22:26:01.314Z"
   },
   "pulls": [
+    {
+      "id": 368,
+      "name": "gorebyss",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 485,
+      "grade": "R",
+      "pulledAt": "2026-12-26T22:26:01.314Z"
+    },
     {
       "id": 795,
       "name": "pheromosa",
@@ -118,18 +128,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-24T21:37:31.215Z"
-    },
-    {
-      "id": 380,
-      "name": "latias",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/380.png",
-      "types": [
-        "dragon",
-        "psychic"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-24T16:44:16.971Z"
     }
   ],
   "pokemon": {
@@ -2387,10 +2385,10 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-25T01:47:02.661Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-25T01:47:02.661Z",
-      "lastPulledAt": "2026-12-25T01:47:02.661Z"
+      "lastPulledAt": "2026-12-26T22:26:01.314Z"
     },
     "370": {
       "id": 370,
