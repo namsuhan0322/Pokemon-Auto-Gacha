@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 439,
-  "updatedAt": "2026-12-26T06:56:22.372Z",
+  "totalPulls": 440,
+  "updatedAt": "2026-12-26T13:57:33.108Z",
   "lastPull": {
-    "id": 16,
-    "name": "pidgey",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+    "id": 209,
+    "name": "snubbull",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
     "types": [
-      "normal",
-      "flying"
+      "fairy"
     ],
-    "totalStats": 251,
+    "totalStats": 300,
     "grade": "N",
-    "pulledAt": "2026-12-26T06:56:22.372Z"
+    "pulledAt": "2026-12-26T13:57:33.108Z"
   },
   "pulls": [
+    {
+      "id": 209,
+      "name": "snubbull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-26T13:57:33.108Z"
+    },
     {
       "id": 16,
       "name": "pidgey",
@@ -118,18 +128,6 @@
       "totalStats": 323,
       "grade": "N",
       "pulledAt": "2026-12-24T09:28:12.063Z"
-    },
-    {
-      "id": 966,
-      "name": "revavroom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png",
-      "types": [
-        "steel",
-        "poison"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T02:42:17.537Z"
     }
   ],
   "pokemon": {
@@ -1506,6 +1504,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T22:00:11.050Z",
       "lastPulledAt": "2026-09-17T22:00:11.050Z"
+    },
+    "209": {
+      "id": 209,
+      "name": "snubbull",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
+      "types": [
+        "fairy"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-26T13:57:33.108Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T13:57:33.108Z",
+      "lastPulledAt": "2026-12-26T13:57:33.108Z"
     },
     "211": {
       "id": 211,
