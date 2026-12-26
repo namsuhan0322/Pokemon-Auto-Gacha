@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-25T20:55:28.598Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-26T00:51:17.371Z",
   "lastPull": {
-    "id": 78,
-    "name": "rapidash",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
+    "id": 789,
+    "name": "cosmog",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
     "types": [
-      "fire"
+      "psychic"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-25T20:55:28.598Z"
+    "totalStats": 200,
+    "grade": "N",
+    "pulledAt": "2026-12-26T00:51:17.371Z"
   },
   "pulls": [
+    {
+      "id": 789,
+      "name": "cosmog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-26T00:51:17.371Z"
+    },
     {
       "id": 78,
       "name": "rapidash",
@@ -118,18 +129,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-23T22:15:32.911Z"
-    },
-    {
-      "id": 695,
-      "name": "heliolisk",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
-      "types": [
-        "electric",
-        "normal"
-      ],
-      "totalStats": 481,
-      "grade": "R",
-      "pulledAt": "2026-12-23T17:42:01.096Z"
     }
   ],
   "pokemon": {
@@ -4334,6 +4333,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T09:42:40.267Z",
       "lastPulledAt": "2026-11-05T09:42:40.267Z"
+    },
+    "789": {
+      "id": 789,
+      "name": "cosmog",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/789.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 200,
+      "grade": "N",
+      "pulledAt": "2026-12-26T00:51:17.371Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T00:51:17.371Z",
+      "lastPulledAt": "2026-12-26T00:51:17.371Z"
     },
     "791": {
       "id": 791,
