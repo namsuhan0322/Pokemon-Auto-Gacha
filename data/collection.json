@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 445,
-  "updatedAt": "2026-12-27T14:52:32.098Z",
+  "totalPulls": 446,
+  "updatedAt": "2026-12-27T19:23:26.595Z",
   "lastPull": {
-    "id": 710,
-    "name": "pumpkaboo-average",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/710.png",
+    "id": 59,
+    "name": "arcanine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
     "types": [
-      "ghost",
-      "grass"
+      "fire"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-27T14:52:32.098Z"
+    "totalStats": 555,
+    "grade": "SR",
+    "pulledAt": "2026-12-27T19:23:26.595Z"
   },
   "pulls": [
+    {
+      "id": 59,
+      "name": "arcanine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 555,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T19:23:26.595Z"
+    },
     {
       "id": 710,
       "name": "pumpkaboo-average",
@@ -117,18 +127,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-25T20:55:28.598Z"
-    },
-    {
-      "id": 969,
-      "name": "glimmet",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
-      "types": [
-        "rock",
-        "poison"
-      ],
-      "totalStats": 350,
-      "grade": "N",
-      "pulledAt": "2026-12-25T15:46:31.694Z"
     }
   ],
   "pokemon": {
@@ -486,6 +484,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-14T01:50:13.705Z",
       "lastPulledAt": "2026-10-14T01:50:13.705Z"
+    },
+    "59": {
+      "id": 59,
+      "name": "arcanine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 555,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T19:23:26.595Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T19:23:26.595Z",
+      "lastPulledAt": "2026-12-27T19:23:26.595Z"
     },
     "60": {
       "id": 60,
