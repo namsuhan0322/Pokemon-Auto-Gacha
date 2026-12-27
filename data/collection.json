@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 443,
-  "updatedAt": "2026-12-27T01:46:02.557Z",
+  "totalPulls": 444,
+  "updatedAt": "2026-12-27T07:49:51.907Z",
   "lastPull": {
-    "id": 196,
-    "name": "espeon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/196.png",
+    "id": 91,
+    "name": "cloyster",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
     "types": [
-      "psychic"
+      "water",
+      "ice"
     ],
     "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-12-27T01:46:02.557Z"
+    "pulledAt": "2026-12-27T07:49:51.907Z"
   },
   "pulls": [
+    {
+      "id": 91,
+      "name": "cloyster",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T07:49:51.907Z"
+    },
     {
       "id": 196,
       "name": "espeon",
@@ -116,17 +129,6 @@
       "totalStats": 210,
       "grade": "N",
       "pulledAt": "2026-12-25T08:10:23.805Z"
-    },
-    {
-      "id": 368,
-      "name": "gorebyss",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/368.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-25T01:47:02.661Z"
     }
   ],
   "pokemon": {
@@ -702,6 +704,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T01:52:55.870Z",
       "lastPulledAt": "2026-10-15T01:52:55.870Z"
+    },
+    "91": {
+      "id": 91,
+      "name": "cloyster",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/91.png",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-27T07:49:51.907Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T07:49:51.907Z",
+      "lastPulledAt": "2026-12-27T07:49:51.907Z"
     },
     "92": {
       "id": 92,
