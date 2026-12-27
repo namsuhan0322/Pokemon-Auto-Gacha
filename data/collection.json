@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 446,
-  "updatedAt": "2026-12-27T19:23:26.595Z",
+  "totalPulls": 447,
+  "updatedAt": "2026-12-27T23:05:52.710Z",
   "lastPull": {
-    "id": 59,
-    "name": "arcanine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/59.png",
+    "id": 269,
+    "name": "dustox",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
     "types": [
-      "fire"
+      "bug",
+      "poison"
     ],
-    "totalStats": 555,
-    "grade": "SR",
-    "pulledAt": "2026-12-27T19:23:26.595Z"
+    "totalStats": 385,
+    "grade": "N",
+    "pulledAt": "2026-12-27T23:05:52.710Z"
   },
   "pulls": [
+    {
+      "id": 269,
+      "name": "dustox",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 385,
+      "grade": "N",
+      "pulledAt": "2026-12-27T23:05:52.710Z"
+    },
     {
       "id": 59,
       "name": "arcanine",
@@ -116,17 +129,6 @@
       "totalStats": 200,
       "grade": "N",
       "pulledAt": "2026-12-26T00:51:17.371Z"
-    },
-    {
-      "id": 78,
-      "name": "rapidash",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/78.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T20:55:28.598Z"
     }
   ],
   "pokemon": {
@@ -1902,10 +1904,10 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-09-20T15:59:12.452Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T15:59:12.452Z",
-      "lastPulledAt": "2026-09-24T01:41:16.146Z"
+      "lastPulledAt": "2026-12-27T23:05:52.710Z"
     },
     "272": {
       "id": 272,
