@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-28T10:27:37.449Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-28T20:59:36.923Z",
   "lastPull": {
-    "id": 444,
-    "name": "gabite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+    "id": 387,
+    "name": "turtwig",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
     "types": [
-      "dragon",
-      "ground"
+      "grass"
     ],
-    "totalStats": 410,
-    "grade": "R",
-    "pulledAt": "2026-12-28T10:27:37.449Z"
+    "totalStats": 318,
+    "grade": "N",
+    "pulledAt": "2026-12-28T20:59:36.923Z"
   },
   "pulls": [
+    {
+      "id": 387,
+      "name": "turtwig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 318,
+      "grade": "N",
+      "pulledAt": "2026-12-28T20:59:36.923Z"
+    },
     {
       "id": 444,
       "name": "gabite",
@@ -118,17 +128,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-26T18:40:06.731Z"
-    },
-    {
-      "id": 209,
-      "name": "snubbull",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/209.png",
-      "types": [
-        "fairy"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-26T13:57:33.108Z"
     }
   ],
   "pokemon": {
@@ -2560,6 +2559,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-07T15:33:09.328Z",
       "lastPulledAt": "2026-12-07T15:33:09.328Z"
+    },
+    "387": {
+      "id": 387,
+      "name": "turtwig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 318,
+      "grade": "N",
+      "pulledAt": "2026-12-28T20:59:36.923Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T20:59:36.923Z",
+      "lastPulledAt": "2026-12-28T20:59:36.923Z"
     },
     "388": {
       "id": 388,
