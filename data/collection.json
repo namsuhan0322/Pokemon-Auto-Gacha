@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 450,
-  "updatedAt": "2026-12-28T20:59:36.923Z",
+  "totalPulls": 451,
+  "updatedAt": "2026-12-29T03:34:02.205Z",
   "lastPull": {
-    "id": 387,
-    "name": "turtwig",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
+    "id": 48,
+    "name": "venonat",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
     "types": [
-      "grass"
+      "bug",
+      "poison"
     ],
-    "totalStats": 318,
+    "totalStats": 305,
     "grade": "N",
-    "pulledAt": "2026-12-28T20:59:36.923Z"
+    "pulledAt": "2026-12-29T03:34:02.205Z"
   },
   "pulls": [
+    {
+      "id": 48,
+      "name": "venonat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-29T03:34:02.205Z"
+    },
     {
       "id": 387,
       "name": "turtwig",
@@ -116,18 +129,6 @@
       "totalStats": 485,
       "grade": "R",
       "pulledAt": "2026-12-26T22:26:01.314Z"
-    },
-    {
-      "id": 795,
-      "name": "pheromosa",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/795.png",
-      "types": [
-        "bug",
-        "fighting"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-26T18:40:06.731Z"
     }
   ],
   "pokemon": {
@@ -395,6 +396,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T22:13:46.172Z",
       "lastPulledAt": "2026-09-21T22:13:46.172Z"
+    },
+    "48": {
+      "id": 48,
+      "name": "venonat",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-29T03:34:02.205Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T03:34:02.205Z",
+      "lastPulledAt": "2026-12-29T03:34:02.205Z"
     },
     "51": {
       "id": 51,
