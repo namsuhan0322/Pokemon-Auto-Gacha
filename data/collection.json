@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 454,
-  "updatedAt": "2026-12-30T00:28:17.519Z",
+  "totalPulls": 455,
+  "updatedAt": "2026-12-30T07:01:34.935Z",
   "lastPull": {
-    "id": 919,
-    "name": "nymble",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/919.png",
+    "id": 325,
+    "name": "spoink",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png",
     "types": [
-      "bug"
+      "psychic"
     ],
-    "totalStats": 210,
+    "totalStats": 330,
     "grade": "N",
-    "pulledAt": "2026-12-30T00:28:17.519Z"
+    "pulledAt": "2026-12-30T07:01:34.935Z"
   },
   "pulls": [
+    {
+      "id": 325,
+      "name": "spoink",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-30T07:01:34.935Z"
+    },
     {
       "id": 919,
       "name": "nymble",
@@ -117,18 +128,6 @@
       "totalStats": 555,
       "grade": "SR",
       "pulledAt": "2026-12-27T19:23:26.595Z"
-    },
-    {
-      "id": 710,
-      "name": "pumpkaboo-average",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/710.png",
-      "types": [
-        "ghost",
-        "grass"
-      ],
-      "totalStats": 335,
-      "grade": "N",
-      "pulledAt": "2026-12-27T14:52:32.098Z"
     }
   ],
   "pokemon": {
@@ -2268,6 +2267,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T23:50:10.097Z",
       "lastPulledAt": "2026-09-18T23:50:10.097Z"
+    },
+    "325": {
+      "id": 325,
+      "name": "spoink",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-30T07:01:34.935Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T07:01:34.935Z",
+      "lastPulledAt": "2026-12-30T07:01:34.935Z"
     },
     "329": {
       "id": 329,
