@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 456,
-  "updatedAt": "2026-12-30T15:00:28.798Z",
+  "totalPulls": 457,
+  "updatedAt": "2026-12-30T21:11:49.227Z",
   "lastPull": {
-    "id": 736,
-    "name": "grubbin",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+    "id": 158,
+    "name": "totodile",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
     "types": [
-      "bug"
+      "water"
     ],
-    "totalStats": 300,
+    "totalStats": 314,
     "grade": "N",
-    "pulledAt": "2026-12-30T15:00:28.798Z"
+    "pulledAt": "2026-12-30T21:11:49.227Z"
   },
   "pulls": [
+    {
+      "id": 158,
+      "name": "totodile",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 314,
+      "grade": "N",
+      "pulledAt": "2026-12-30T21:11:49.227Z"
+    },
     {
       "id": 736,
       "name": "grubbin",
@@ -116,18 +127,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-28T02:46:59.464Z"
-    },
-    {
-      "id": 269,
-      "name": "dustox",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/269.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 385,
-      "grade": "N",
-      "pulledAt": "2026-12-27T23:05:52.710Z"
     }
   ],
   "pokemon": {
@@ -1254,10 +1253,10 @@
       "totalStats": 314,
       "grade": "N",
       "pulledAt": "2026-09-25T06:41:21.631Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T06:41:21.631Z",
-      "lastPulledAt": "2026-09-25T06:41:21.631Z"
+      "lastPulledAt": "2026-12-30T21:11:49.227Z"
     },
     "162": {
       "id": 162,
