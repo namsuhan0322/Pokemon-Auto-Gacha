@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-31T16:44:56.534Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-31T22:18:11.964Z",
   "lastPull": {
-    "id": 705,
-    "name": "sliggoo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
+    "id": 692,
+    "name": "clauncher",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/692.png",
     "types": [
-      "dragon"
+      "water"
     ],
-    "totalStats": 452,
-    "grade": "R",
-    "pulledAt": "2026-12-31T16:44:56.534Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-31T22:18:11.964Z"
   },
   "pulls": [
+    {
+      "id": 692,
+      "name": "clauncher",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/692.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-31T22:18:11.964Z"
+    },
     {
       "id": 705,
       "name": "sliggoo",
@@ -114,18 +125,6 @@
       "totalStats": 385,
       "grade": "N",
       "pulledAt": "2026-12-29T11:35:17.857Z"
-    },
-    {
-      "id": 48,
-      "name": "venonat",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/48.png",
-      "types": [
-        "bug",
-        "poison"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-29T03:34:02.205Z"
     }
   ],
   "pokemon": {
@@ -4069,10 +4068,10 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-11-21T12:06:12.194Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-21T12:06:12.194Z",
-      "lastPulledAt": "2026-11-21T12:06:12.194Z"
+      "lastPulledAt": "2026-12-31T22:18:11.964Z"
     },
     "693": {
       "id": 693,
