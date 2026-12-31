@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 459,
-  "updatedAt": "2026-12-31T08:38:41.696Z",
+  "totalPulls": 460,
+  "updatedAt": "2026-12-31T16:44:56.534Z",
   "lastPull": {
-    "id": 447,
-    "name": "riolu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png",
+    "id": 705,
+    "name": "sliggoo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
     "types": [
-      "fighting"
+      "dragon"
     ],
-    "totalStats": 285,
-    "grade": "N",
-    "pulledAt": "2026-12-31T08:38:41.696Z"
+    "totalStats": 452,
+    "grade": "R",
+    "pulledAt": "2026-12-31T16:44:56.534Z"
   },
   "pulls": [
+    {
+      "id": 705,
+      "name": "sliggoo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/705.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 452,
+      "grade": "R",
+      "pulledAt": "2026-12-31T16:44:56.534Z"
+    },
     {
       "id": 447,
       "name": "riolu",
@@ -115,17 +126,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-29T03:34:02.205Z"
-    },
-    {
-      "id": 387,
-      "name": "turtwig",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/387.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 318,
-      "grade": "N",
-      "pulledAt": "2026-12-28T20:59:36.923Z"
     }
   ],
   "pokemon": {
@@ -4178,10 +4178,10 @@
       "totalStats": 452,
       "grade": "R",
       "pulledAt": "2026-09-25T20:33:19.467Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-25T20:33:19.467Z",
-      "lastPulledAt": "2026-09-25T20:33:19.467Z"
+      "lastPulledAt": "2026-12-31T16:44:56.534Z"
     },
     "707": {
       "id": 707,
