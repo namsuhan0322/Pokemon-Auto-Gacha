@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2027-01-01T02:52:26.020Z",
+  "totalPulls": 463,
+  "updatedAt": "2027-01-01T10:37:43.954Z",
   "lastPull": {
-    "id": 565,
-    "name": "carracosta",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/565.png",
+    "id": 304,
+    "name": "aron",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
     "types": [
-      "water",
+      "steel",
       "rock"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2027-01-01T02:52:26.020Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2027-01-01T10:37:43.954Z"
   },
   "pulls": [
+    {
+      "id": 304,
+      "name": "aron",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
+      "types": [
+        "steel",
+        "rock"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2027-01-01T10:37:43.954Z"
+    },
     {
       "id": 565,
       "name": "carracosta",
@@ -114,18 +126,6 @@
       "totalStats": 210,
       "grade": "N",
       "pulledAt": "2026-12-30T00:28:17.519Z"
-    },
-    {
-      "id": 559,
-      "name": "scraggy",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/559.png",
-      "types": [
-        "dark",
-        "fighting"
-      ],
-      "totalStats": 348,
-      "grade": "N",
-      "pulledAt": "2026-12-29T19:04:16.658Z"
     }
   ],
   "pokemon": {
@@ -2141,6 +2141,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T00:35:28.835Z",
       "lastPulledAt": "2026-10-01T00:35:28.835Z"
+    },
+    "304": {
+      "id": 304,
+      "name": "aron",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
+      "types": [
+        "steel",
+        "rock"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2027-01-01T10:37:43.954Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T10:37:43.954Z",
+      "lastPulledAt": "2027-01-01T10:37:43.954Z"
     },
     "305": {
       "id": 305,
