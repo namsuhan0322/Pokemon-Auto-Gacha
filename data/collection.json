@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 463,
-  "updatedAt": "2027-01-01T10:37:43.954Z",
+  "totalPulls": 464,
+  "updatedAt": "2027-01-01T18:30:48.495Z",
   "lastPull": {
-    "id": 304,
-    "name": "aron",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
+    "id": 1024,
+    "name": "terapagos",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
     "types": [
-      "steel",
-      "rock"
+      "normal"
     ],
-    "totalStats": 330,
-    "grade": "N",
-    "pulledAt": "2027-01-01T10:37:43.954Z"
+    "totalStats": 450,
+    "grade": "R",
+    "pulledAt": "2027-01-01T18:30:48.495Z"
   },
   "pulls": [
+    {
+      "id": 1024,
+      "name": "terapagos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2027-01-01T18:30:48.495Z"
+    },
     {
       "id": 304,
       "name": "aron",
@@ -115,17 +125,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-30T07:01:34.935Z"
-    },
-    {
-      "id": 919,
-      "name": "nymble",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/919.png",
-      "types": [
-        "bug"
-      ],
-      "totalStats": 210,
-      "grade": "N",
-      "pulledAt": "2026-12-30T00:28:17.519Z"
     }
   ],
   "pokemon": {
@@ -5832,6 +5831,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T22:27:06.800Z",
       "lastPulledAt": "2026-10-21T22:27:06.800Z"
+    },
+    "1024": {
+      "id": 1024,
+      "name": "terapagos",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2027-01-01T18:30:48.495Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T18:30:48.495Z",
+      "lastPulledAt": "2027-01-01T18:30:48.495Z"
     }
   },
   "typeTotals": {
