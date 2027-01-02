@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 467,
-  "updatedAt": "2027-01-02T12:57:40.224Z",
+  "totalPulls": 468,
+  "updatedAt": "2027-01-02T18:52:36.540Z",
   "lastPull": {
-    "id": 448,
-    "name": "lucario",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+    "id": 421,
+    "name": "cherrim",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png",
     "types": [
-      "fighting",
-      "steel"
+      "grass"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2027-01-02T12:57:40.224Z"
+    "totalStats": 450,
+    "grade": "R",
+    "pulledAt": "2027-01-02T18:52:36.540Z"
   },
   "pulls": [
+    {
+      "id": 421,
+      "name": "cherrim",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2027-01-02T18:52:36.540Z"
+    },
     {
       "id": 448,
       "name": "lucario",
@@ -116,17 +126,6 @@
       "totalStats": 285,
       "grade": "N",
       "pulledAt": "2026-12-31T08:38:41.696Z"
-    },
-    {
-      "id": 179,
-      "name": "mareep",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/179.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 280,
-      "grade": "N",
-      "pulledAt": "2026-12-31T01:44:32.704Z"
     }
   ],
   "pokemon": {
@@ -2850,6 +2849,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T01:18:48.735Z",
       "lastPulledAt": "2026-10-16T01:18:48.735Z"
+    },
+    "421": {
+      "id": 421,
+      "name": "cherrim",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/421.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 450,
+      "grade": "R",
+      "pulledAt": "2027-01-02T18:52:36.540Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T18:52:36.540Z",
+      "lastPulledAt": "2027-01-02T18:52:36.540Z"
     },
     "425": {
       "id": 425,
