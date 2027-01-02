@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 464,
-  "updatedAt": "2027-01-01T18:30:48.495Z",
+  "totalPulls": 465,
+  "updatedAt": "2027-01-02T00:04:46.632Z",
   "lastPull": {
-    "id": 1024,
-    "name": "terapagos",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+    "id": 513,
+    "name": "pansear",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png",
     "types": [
-      "normal"
+      "fire"
     ],
-    "totalStats": 450,
-    "grade": "R",
-    "pulledAt": "2027-01-01T18:30:48.495Z"
+    "totalStats": 316,
+    "grade": "N",
+    "pulledAt": "2027-01-02T00:04:46.632Z"
   },
   "pulls": [
+    {
+      "id": 513,
+      "name": "pansear",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/513.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 316,
+      "grade": "N",
+      "pulledAt": "2027-01-02T00:04:46.632Z"
+    },
     {
       "id": 1024,
       "name": "terapagos",
@@ -114,17 +125,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-30T15:00:28.798Z"
-    },
-    {
-      "id": 325,
-      "name": "spoink",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/325.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-12-30T07:01:34.935Z"
     }
   ],
   "pokemon": {
@@ -3401,10 +3401,10 @@
       "totalStats": 316,
       "grade": "N",
       "pulledAt": "2026-10-08T08:53:15.262Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T08:53:15.262Z",
-      "lastPulledAt": "2026-10-08T08:53:15.262Z"
+      "lastPulledAt": "2027-01-02T00:04:46.632Z"
     },
     "514": {
       "id": 514,
