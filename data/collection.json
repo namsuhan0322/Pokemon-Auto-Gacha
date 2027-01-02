@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 466,
-  "updatedAt": "2027-01-02T05:55:27.409Z",
+  "totalPulls": 467,
+  "updatedAt": "2027-01-02T12:57:40.224Z",
   "lastPull": {
-    "id": 186,
-    "name": "politoed",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/186.png",
+    "id": 448,
+    "name": "lucario",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
     "types": [
-      "water"
+      "fighting",
+      "steel"
     ],
-    "totalStats": 500,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2027-01-02T05:55:27.409Z"
+    "pulledAt": "2027-01-02T12:57:40.224Z"
   },
   "pulls": [
+    {
+      "id": 448,
+      "name": "lucario",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2027-01-02T12:57:40.224Z"
+    },
     {
       "id": 186,
       "name": "politoed",
@@ -114,17 +127,6 @@
       "totalStats": 280,
       "grade": "N",
       "pulledAt": "2026-12-31T01:44:32.704Z"
-    },
-    {
-      "id": 158,
-      "name": "totodile",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/158.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 314,
-      "grade": "N",
-      "pulledAt": "2026-12-30T21:11:49.227Z"
     }
   ],
   "pokemon": {
@@ -3034,6 +3036,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-24T13:38:20.326Z",
       "lastPulledAt": "2026-12-31T08:38:41.696Z"
+    },
+    "448": {
+      "id": 448,
+      "name": "lucario",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+      "types": [
+        "fighting",
+        "steel"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2027-01-02T12:57:40.224Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T12:57:40.224Z",
+      "lastPulledAt": "2027-01-02T12:57:40.224Z"
     },
     "451": {
       "id": 451,
